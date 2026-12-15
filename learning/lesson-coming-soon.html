@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson coming soon | Franklin Codes</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Franklin<span>Codes</span></h2>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#courses">Courses</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="about">
+        <p class="tagline">LEARNING IN PROGRESS</p>
+        <h1 id="lesson-title">This lesson is coming soon</h1>
+        <p>
+            This module is part of the learning hub, but its lesson notes are
+            still being prepared. Try another course while it is being built.
+        </p>
+        <a class="btn" href="../index.html#courses">Browse courses</a>
+    </main>
+
+    <footer>
+        <p>Franklin Mwangi | Learning one step at a time</p>
+    </footer>
+
+    <script>
+        const slug = decodeURIComponent(location.pathname.split("/").pop())
+            .replace(/\.html?$/i, "");
+        const title = slug === "lesson-coming-soon"
+            ? "This lesson"
+            : slug
+                .replace(/-year(\d+)/gi, " Year $1")
+                .replace(/-module(\d+)/gi, " Module $1")
+                .replace(/\byear(\d+)/gi, "Year $1")
+                .replace(/-/g, " ")
+                .replace(/\b\w/g, (letter) => letter.toUpperCase());
+        document.title = `${title} | Lesson coming soon`;
+        document.getElementById("lesson-title").textContent = `${title} is coming soon`;
+    </script>
+</body>
+</html>
