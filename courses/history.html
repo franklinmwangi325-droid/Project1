@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History and Citizenship | HolidayHub</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f8f5;
+            color: #26352c;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #145c3b;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        header h2 {
+            font-size: 25px;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #145c3b, #27865a);
+            color: white;
+            text-align: center;
+            padding: 75px 20px;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 700px;
+            margin: auto;
+            font-size: 17px;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1100px;
+            margin: 45px auto;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #145c3b;
+            margin-bottom: 12px;
+            font-size: 29px;
+        }
+
+        .intro {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 35px;
+            color: #627067;
+        }
+
+        .year-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 25px;
+        }
+
+        .year-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+            border-top: 5px solid #238653;
+            transition: 0.3s;
+        }
+
+        .year-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+        }
+
+        .year-card .icon {
+            font-size: 38px;
+            margin-bottom: 12px;
+        }
+
+        .year-card h3 {
+            color: #145c3b;
+            margin-bottom: 10px;
+            font-size: 22px;
+        }
+
+        .year-card p {
+            color: #66736a;
+            margin-bottom: 22px;
+        }
+
+        .year-card a {
+            display: inline-block;
+            background: #19804e;
+            color: white;
+            padding: 11px 20px;
+            border-radius: 7px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .year-card a:hover {
+            background: #105c37;
+        }
+
+        .skills {
+            background: #e5f2e9;
+            padding: 35px;
+            border-radius: 15px;
+            margin-top: 45px;
+        }
+
+        .skills h2 {
+            color: #145c3b;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .skills ul {
+            max-width: 650px;
+            margin: auto;
+            padding-left: 25px;
+        }
+
+        .skills li {
+            margin: 9px 0;
+        }
+
+        footer {
+            background: #123f2c;
+            color: white;
+            text-align: center;
+            padding: 22px;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 29px;
+            }
+
+            .container {
+                width: 92%;
+            }
+
+            header {
+                padding: 18px 5%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>HolidayHub</h2>
+        <a href="../index.html">← Back to Home</a>
+    </header>
+
+    <section class="hero">
+        <h1>📜 History and Citizenship</h1>
+        <p>
+            Discover the past, understand the present and prepare
+            for the future. Explore historical events, African
+            heritage, Kenyan history and responsible citizenship.
+        </p>
+    </section>
+
+    <main class="container">
+
+        <h2 class="section-title">Explore Your Learning Years</h2>
+
+        <p class="intro">
+            Choose your year below to explore organised lessons,
+            historical timelines, maps, activities and revision questions.
+        </p>
+
+        <div class="year-grid">
+
+            <div class="year-card">
+                <div class="icon">🏺</div>
+                <h3>Year 1 – Grade 10</h3>
+                <p>
+                    Build a foundation in historical knowledge,
+                    sources of history, African societies and citizenship.
+                </p>
+                <a href="../years/history-year1.html">
+                    Explore Year 1 →
+                </a>
+            </div>
+
+            <div class="year-card">
+                <div class="icon">🌍</div>
+                <h3>Year 2 – Grade 11</h3>
+                <p>
+                    Explore historical developments, societies,
+                    leadership, change and important world events.
+                </p>
+                <a href="../years/history-year2.html">
+                    Explore Year 2 →
+                </a>
+            </div>
+
+            <div class="year-card">
+                <div class="icon">🏛️</div>
+                <h3>Year 3 – Grade 12</h3>
+                <p>
+                    Deepen your historical understanding and examine
+                    citizenship, governance and global connections.
+                </p>
+                <a href="../years/history-year3.html">
+                    Explore Year 3 →
+                </a>
+            </div>
+
+        </div>
+
+        <section class="skills">
+            <h2>What You Will Develop</h2>
+            <ul>
+                <li>Historical research and source interpretation.</li>
+                <li>Understanding of timelines and historical events.</li>
+                <li>Critical thinking and evidence-based explanations.</li>
+                <li>Awareness of Kenyan and African heritage.</li>
+                <li>Responsible citizenship and respect for diversity.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 HolidayHub | Learn from the Past, Shape the Future</p>
+    </footer>
+
+</body>
+</html>

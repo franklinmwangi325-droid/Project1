@@ -1,0 +1,366 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geography Year 1 | HolidayHub</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f8f5;
+            color: #26382e;
+            line-height: 1.6;
+        }
+
+        header {
+            background: white;
+            padding: 18px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #16834b;
+        }
+
+        header a {
+            color: #16834b;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero {
+            width: 86%;
+            margin: 35px auto;
+            padding: 55px;
+            border-radius: 22px;
+            color: white;
+            background: linear-gradient(120deg, #075c38, #20a568);
+        }
+
+        .hero span {
+            display: inline-block;
+            background: rgba(255,255,255,0.17);
+            padding: 7px 15px;
+            border-radius: 30px;
+            font-size: 13px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 12px;
+        }
+
+        .hero p {
+            max-width: 650px;
+            color: #e5fff0;
+            font-size: 17px;
+        }
+
+        .container {
+            width: 86%;
+            margin: 45px auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .section-title h2 {
+            color: #126b40;
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        .section-title p {
+            color: #718076;
+        }
+
+        .overview {
+            background: white;
+            padding: 28px;
+            border-radius: 16px;
+            margin-bottom: 45px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.04);
+        }
+
+        .overview h2 {
+            color: #126b40;
+            margin-bottom: 10px;
+        }
+
+        .overview p {
+            color: #596b60;
+        }
+
+        .module-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .module-card {
+            background: white;
+            padding: 25px;
+            border-radius: 16px;
+            border: 1px solid #e1eee5;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.04);
+            transition: 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .module-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.09);
+        }
+
+        .module-number {
+            width: 45px;
+            height: 45px;
+            background: #e5f4e9;
+            color: #16834b;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 12px;
+            font-size: 19px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .module-card h3 {
+            color: #126b40;
+            font-size: 19px;
+            margin-bottom: 10px;
+        }
+
+        .module-card p {
+            color: #68776d;
+            font-size: 14px;
+            margin-bottom: 18px;
+            flex-grow: 1;
+        }
+
+        .module-card a {
+            display: inline-block;
+            text-align: center;
+            background: #16834b;
+            color: white;
+            text-decoration: none;
+            padding: 11px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .module-card a:hover {
+            background: #075c38;
+        }
+
+        .learning-tip {
+            margin-top: 45px;
+            padding: 25px;
+            background: #e5f4e9;
+            border-left: 5px solid #16834b;
+            border-radius: 12px;
+        }
+
+        .learning-tip h3 {
+            color: #126b40;
+            margin-bottom: 8px;
+        }
+
+        footer {
+            background: #123d2b;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 60px;
+        }
+
+        @media (max-width: 900px) {
+            .module-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 16px 5%;
+            }
+
+            .hero {
+                width: 92%;
+                padding: 30px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .container {
+                width: 92%;
+            }
+
+            .module-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">HolidayHub.</div>
+        <a href="../courses/geography.html">← Geography Home</a>
+    </header>
+
+    <section class="hero">
+        <span>HUMANITIES • GEOGRAPHY • YEAR 1</span>
+
+        <h1>Discover the World Around You</h1>
+
+        <p>
+            Build your geographical knowledge through practical
+            skills, natural processes and human activities.
+            Learn through notes, examples, activities and revision.
+        </p>
+    </section>
+
+    <main class="container">
+
+        <section class="overview">
+            <h2>Welcome to Geography Year 1</h2>
+
+            <p>
+                In this learning year, you will explore how the
+                Earth works and how people interact with their
+                environment. You will develop map-reading,
+                geographical data analysis and observation skills.
+                You will also study rocks, earth movements,
+                agriculture, mining, energy and industry.
+            </p>
+        </section>
+
+        <section>
+            <div class="section-title">
+                <h2>Your Learning Modules</h2>
+                <p>Choose a module below to begin learning.</p>
+            </div>
+
+            <div class="module-grid">
+
+                <div class="module-card">
+                    <div class="module-number">01</div>
+                    <h3>Introduction to Geography</h3>
+                    <p>
+                        Explore the meaning, branches and importance
+                        of Geography. Discover its relationship with
+                        other subjects and possible careers.
+                    </p>
+                    <a href="../learning/geography-year1-module1.html">
+                        Open Module 1 →
+                    </a>
+                </div>
+
+                <div class="module-card">
+                    <div class="module-number">02</div>
+                    <h3>Map Reading and Interpretation</h3>
+                    <p>
+                        Learn map symbols, scale, direction,
+                        grid references, contours and how to
+                        interpret geographical maps.
+                    </p>
+                    <a href="../learning/geography-year1-module2.html">
+                        Open Module 2 →
+                    </a>
+                </div>
+
+                <div class="module-card">
+                    <div class="module-number">03</div>
+                    <h3>Statistical Methods and GIS</h3>
+                    <p>
+                        Understand geographical data, tables,
+                        graphs, statistical presentation and
+                        Geographic Information Systems.
+                    </p>
+                    <a href="../learning/geography-year1-module3.html">
+                        Open Module 3 →
+                    </a>
+                </div>
+
+                <div class="module-card">
+                    <div class="module-number">04</div>
+                    <h3>Rocks and Earth Movements</h3>
+                    <p>
+                        Study rock types, the formation of rocks,
+                        internal earth forces, folding and
+                        their effects on landscapes.
+                    </p>
+                    <a href="../learning/geography-year1-module4.html">
+                        Open Module 4 →
+                    </a>
+                </div>
+
+                <div class="module-card">
+                    <div class="module-number">05</div>
+                    <h3>Vulcanicity and Earthquakes</h3>
+                    <p>
+                        Explore volcanic activity, earthquake
+                        processes, landforms and their effects
+                        on people and the environment.
+                    </p>
+                    <a href="../learning/geography-year1-module5.html">
+                        Open Module 5 →
+                    </a>
+                </div>
+
+                <div class="module-card">
+                    <div class="module-number">06</div>
+                    <h3>Human and Economic Activities</h3>
+                    <p>
+                        Learn about agriculture, mining, energy
+                        resources and industries, including their
+                        importance and environmental effects.
+                    </p>
+                    <a href="../learning/geography-year1-module6.html">
+                        Open Module 6 →
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="learning-tip">
+            <h3>💡 Learning Tip</h3>
+            <p>
+                Keep a Geography notebook. Practise drawing maps,
+                interpreting diagrams and explaining geographical
+                processes using examples from Kenya and other parts
+                of the world.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 HolidayHub. Learn Today, Explore Tomorrow.</p>
+    </footer>
+
+</body>
+</html>

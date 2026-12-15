@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="sw">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kiswahili Year 1 | HolidayHub</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        background: #f4f8f5;
+        color: #20352a;
+        line-height: 1.6;
+      }
+
+      header {
+        background: #075c3b;
+        color: white;
+        padding: 20px 8%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      header h2 {
+        font-size: 25px;
+      }
+
+      header a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      .hero {
+        background: linear-gradient(135deg, #075c3b, #15945e);
+        color: white;
+        text-align: center;
+        padding: 65px 8%;
+      }
+
+      .tag {
+        display: inline-block;
+        background: #d8f5e5;
+        color: #075c3b;
+        padding: 7px 16px;
+        border-radius: 30px;
+        font-size: 13px;
+        font-weight: bold;
+        margin-bottom: 18px;
+      }
+
+      .hero h1 {
+        font-size: clamp(32px, 5vw, 48px);
+        margin-bottom: 15px;
+      }
+
+      .hero p {
+        max-width: 720px;
+        margin: auto;
+        color: #e6fff0;
+        font-size: 17px;
+      }
+
+      .container {
+        width: 84%;
+        max-width: 1150px;
+        margin: 45px auto;
+      }
+
+      .heading {
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      .heading h2 {
+        color: #075c3b;
+        font-size: 30px;
+        margin-bottom: 8px;
+      }
+
+      .heading p {
+        color: #66756b;
+      }
+
+      .modules {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+        gap: 22px;
+      }
+
+      .module-card {
+        background: white;
+        border: 1px solid #e0ebe3;
+        border-radius: 16px;
+        padding: 25px;
+        box-shadow: 0 5px 18px rgba(0, 0, 0, 0.05);
+        display: flex;
+        flex-direction: column;
+        transition: 0.25s;
+      }
+
+      .module-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 12px 25px rgba(0, 80, 45, 0.12);
+      }
+
+      .number {
+        width: 48px;
+        height: 48px;
+        display: grid;
+        place-items: center;
+        background: #e0f5e8;
+        color: #087044;
+        border-radius: 13px;
+        font-size: 20px;
+        font-weight: bold;
+        margin-bottom: 18px;
+      }
+
+      .module-card h3 {
+        color: #075c3b;
+        font-size: 20px;
+        margin-bottom: 10px;
+      }
+
+      .module-card p {
+        color: #647269;
+        font-size: 14px;
+        margin-bottom: 20px;
+        flex-grow: 1;
+      }
+
+      .module-card a {
+        display: block;
+        background: #087044;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        padding: 11px;
+        border-radius: 8px;
+        font-weight: bold;
+      }
+
+      .module-card a:hover {
+        background: #064d31;
+      }
+
+      .tip {
+        background: #e4f5e9;
+        border-left: 5px solid #15945e;
+        border-radius: 10px;
+        padding: 23px;
+        margin-top: 40px;
+      }
+
+      .tip h3 {
+        color: #075c3b;
+        margin-bottom: 8px;
+      }
+
+      .tip p {
+        color: #425b4b;
+      }
+
+      footer {
+        background: #073e2b;
+        color: #d9eee2;
+        text-align: center;
+        padding: 25px;
+        margin-top: 60px;
+        font-size: 14px;
+      }
+
+      @media (max-width: 600px) {
+        header {
+          padding: 18px 5%;
+        }
+
+        .hero {
+          padding: 50px 6%;
+        }
+
+        .container {
+          width: 90%;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h2>HolidayHub</h2>
+      <a href="../courses/kiswahili.html">← Rudi Kiswahili</a>
+    </header>
+
+    <section class="hero">
+      <span class="tag">SENIOR SCHOOL • YEAR 1</span>
+      <h1>Kiswahili Year 1</h1>
+      <p>
+        Karibu katika masomo ya Kiswahili! Jenga uwezo wako wa kusikiliza,
+        kuzungumza, kusoma na kuandika kwa ufasaha.
+      </p>
+    </section>
+
+    <main class="container">
+      <div class="heading">
+        <h2>Moduli za Kujifunza</h2>
+        <p>Chagua moduli unayotaka kuanza nayo.</p>
+      </div>
+
+      <section class="modules">
+        <article class="module-card">
+          <div class="number">01</div>
+          <h3>Kusikiliza na Kuzungumza</h3>
+          <p>
+            Jifunze kusikiliza kwa makini, kuelewa ujumbe, kutamka maneno vizuri
+            na kushiriki katika mazungumzo.
+          </p>
+          <a href="../learning/kiswahili-year1-module1.html">
+            Fungua Moduli →
+          </a>
+        </article>
+
+        <article class="module-card">
+          <div class="number">02</div>
+          <h3>Kusoma na Ufahamu</h3>
+          <p>
+            Boresha usomaji wako, tambua mawazo makuu, elewa ujumbe na kujibu
+            maswali kutokana na matini.
+          </p>
+          <a href="../learning/kiswahili-year1-module2.html">
+            Fungua Moduli →
+          </a>
+        </article>
+
+        <article class="module-card">
+          <div class="number">03</div>
+          <h3>Sarufi na Matumizi ya Lugha</h3>
+          <p>
+            Chunguza aina za maneno, ngeli, vitenzi, miundo ya sentensi na
+            matumizi sahihi ya lugha.
+          </p>
+          <a href="../learning/kiswahili-year1-module3.html">
+            Fungua Moduli →
+          </a>
+        </article>
+
+        <article class="module-card">
+          <div class="number">04</div>
+          <h3>Kuandika</h3>
+          <p>
+            Jifunze kupanga mawazo, kuandika aya, kutumia viakifishi na
+            kuwasilisha ujumbe kwa maandishi.
+          </p>
+          <a href="../learning/kiswahili-year1-module4.html">
+            Fungua Moduli →
+          </a>
+        </article>
+      </section>
+
+      <section class="tip">
+        <h3>📘 Kidokezo cha Kujifunza</h3>
+        <p>
+          Soma Kiswahili kila siku, andika sentensi zako mwenyewe, jifunze
+          msamiati mpya na fanya mazoezi ya ufahamu. Kumbuka kupitia
+          ulichojifunza kabla ya kuendelea.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 HolidayHub | Elimu ni Ufunguo wa Maisha.</p>
+    </footer>
+  </body>
+</html>

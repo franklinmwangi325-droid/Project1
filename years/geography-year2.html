@@ -1,0 +1,595 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Geography Year 2 | HolidayHub</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f8f5;
+    color: #26382e;
+    line-height: 1.6;
+}
+
+header {
+    background: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #16834b;
+}
+
+header a {
+    color: #16834b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    width: 88%;
+    margin: 35px auto;
+    padding: 55px;
+    border-radius: 22px;
+    color: white;
+    background: linear-gradient(120deg, #064c32, #20a568);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.17);
+    padding: 7px 15px;
+    border-radius: 25px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #e5fff0;
+    margin-bottom: 22px;
+}
+
+.hero-button {
+    display: inline-block;
+    background: white;
+    color: #087343;
+    padding: 12px 21px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero-icon {
+    font-size: 105px;
+    opacity: 0.9;
+}
+
+.container {
+    width: 88%;
+    max-width: 1150px;
+    margin: 45px auto;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.section-heading h2 {
+    color: #126b40;
+    font-size: 29px;
+    margin-bottom: 8px;
+}
+
+.section-heading p {
+    color: #728078;
+}
+
+.intro {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    margin-bottom: 45px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.04);
+}
+
+.intro h2 {
+    color: #126b40;
+    margin-bottom: 10px;
+}
+
+.module-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.module-card {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid #e2eee5;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.04);
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.module-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.09);
+}
+
+.module-icon {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.module-number {
+    color: #16834b;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.module-card h3 {
+    color: #126b40;
+    font-size: 19px;
+    margin: 8px 0;
+}
+
+.module-card p {
+    color: #69796e;
+    font-size: 14px;
+    flex-grow: 1;
+    margin-bottom: 18px;
+}
+
+.module-card a {
+    background: #16834b;
+    color: white;
+    text-align: center;
+    padding: 11px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.module-card a:hover {
+    background: #075c38;
+}
+
+.diagram-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-top: 25px;
+}
+
+.diagram-card {
+    background: white;
+    border-radius: 17px;
+    padding: 22px;
+    border: 1px solid #e2eee5;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.04);
+    overflow: hidden;
+}
+
+.diagram-card h3 {
+    color: #126b40;
+    margin-bottom: 8px;
+}
+
+.diagram-card p {
+    color: #6b7b70;
+    font-size: 14px;
+}
+
+.diagram-card svg {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+}
+
+.diagram-caption {
+    text-align: center;
+    color: #16834b;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.tip {
+    background: #e4f3e9;
+    padding: 25px;
+    border-left: 5px solid #16834b;
+    border-radius: 12px;
+    margin-top: 40px;
+}
+
+.tip h3 {
+    color: #126b40;
+    margin-bottom: 8px;
+}
+
+footer {
+    background: #123d2b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 60px;
+}
+
+@media(max-width: 850px) {
+    .module-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        padding: 35px;
+    }
+
+    .hero-icon {
+        font-size: 75px;
+    }
+}
+
+@media(max-width: 600px) {
+    header {
+        padding: 15px 5%;
+    }
+
+    .hero {
+        width: 92%;
+        padding: 28px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero-icon {
+        display: none;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    .module-grid,
+    .diagram-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">HolidayHub.</div>
+    <a href="../courses/geography.html">← Geography Home</a>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <span class="hero-tag">HUMANITIES • GEOGRAPHY • YEAR 2</span>
+
+        <h1>Discover the Forces That Shape Our World</h1>
+
+        <p>
+            Explore weather, climate, vegetation, rivers, soils,
+            agriculture, wildlife and tourism through interactive
+            learning and geographical diagrams.
+        </p>
+
+        <a href="#modules" class="hero-button">
+            Explore Year 2 →
+        </a>
+    </div>
+
+    <div class="hero-icon">🌍</div>
+</section>
+
+<main class="container">
+
+<section class="intro">
+    <h2>Welcome to Geography Year 2</h2>
+
+    <p>
+        Welcome to another exciting stage of your Geography journey!
+        In this year, you will develop practical geographical skills
+        and investigate natural systems and human activities.
+    </p>
+
+    <p>
+        You will learn how weather and climate influence vegetation,
+        how rivers shape the land, how soils develop and how people
+        use natural resources. Diagrams, examples, activities and
+        revision exercises will help you understand each topic.
+    </p>
+</section>
+
+<section id="modules">
+    <div class="section-heading">
+        <h2>Your Year 2 Modules</h2>
+        <p>Select a module to explore its lessons and diagrams.</p>
+    </div>
+
+    <div class="module-grid">
+
+        <div class="module-card">
+            <div class="module-icon">🧭</div>
+            <span class="module-number">MODULE 01</span>
+            <h3>Advanced Practical Geography</h3>
+            <p>
+                Explore topographical maps, elementary surveying,
+                statistical methods and Geographic Information
+                Systems (GIS).
+            </p>
+            <a href="../learning/geography-year2-module1.html">
+                Open Module 1 →
+            </a>
+        </div>
+
+        <div class="module-card">
+            <div class="module-icon">🌦️</div>
+            <span class="module-number">MODULE 02</span>
+            <h3>Weather and Climate</h3>
+            <p>
+                Understand weather elements, instruments,
+                atmospheric conditions, climate patterns and
+                factors influencing climate.
+            </p>
+            <a href="../learning/geography-year2-module2.html">
+                Open Module 2 →
+            </a>
+        </div>
+
+        <div class="module-card">
+            <div class="module-icon">🌳</div>
+            <span class="module-number">MODULE 03</span>
+            <h3>Vegetation and Weathering</h3>
+            <p>
+                Study vegetation types, factors influencing plant
+                distribution and the processes responsible for
+                breaking down rocks.
+            </p>
+            <a href="../learning/geography-year2-module3.html">
+                Open Module 3 →
+            </a>
+        </div>
+
+        <div class="module-card">
+            <div class="module-icon">⛰️</div>
+            <span class="module-number">MODULE 04</span>
+            <h3>Mass Wasting and Soils</h3>
+            <p>
+                Explore downslope movement of materials, soil
+                formation, soil profiles, properties and
+                conservation.
+            </p>
+            <a href="../learning/geography-year2-module4.html">
+                Open Module 4 →
+            </a>
+        </div>
+
+        <div class="module-card">
+            <div class="module-icon">💧</div>
+            <span class="module-number">MODULE 05</span>
+            <h3>Water Cycle and Rivers</h3>
+            <p>
+                Understand the hydrological cycle, river systems,
+                river processes, drainage patterns and
+                landforms created by rivers.
+            </p>
+            <a href="../learning/geography-year2-module5.html">
+                Open Module 5 →
+            </a>
+        </div>
+
+        <div class="module-card">
+            <div class="module-icon">🌱</div>
+            <span class="module-number">MODULE 06</span>
+            <h3>Human and Economic Activities</h3>
+            <p>
+                Discover agriculture, wildlife, tourism,
+                transport and communication, including their
+                importance and environmental impacts.
+            </p>
+            <a href="../learning/geography-year2-module6.html">
+                Open Module 6 →
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<section style="margin-top:55px;">
+    <div class="section-heading">
+        <h2>Explore Geography Through Diagrams</h2>
+        <p>Visual learning makes geographical processes easier to understand.</p>
+    </div>
+
+    <div class="diagram-grid">
+
+        <div class="diagram-card">
+            <h3>1. The Water Cycle</h3>
+            <p>
+                Water continuously moves between the atmosphere,
+                land and oceans through different processes.
+            </p>
+
+            <svg viewBox="0 0 500 320"
+                 xmlns="http://www.w3.org/2000/svg"
+                 role="img"
+                 aria-label="Diagram of the water cycle">
+
+                <defs>
+                    <marker id="waterArrow" markerWidth="8" markerHeight="8"
+                        refX="5" refY="3" orient="auto">
+                        <path d="M0,0 L6,3 L0,6" fill="#168dcc"/>
+                    </marker>
+                </defs>
+
+                <rect x="0" y="0" width="500" height="320"
+                      rx="12" fill="#edf8ff"/>
+
+                <circle cx="420" cy="55" r="27" fill="#f5c84b"/>
+                <g stroke="#e9ad28" stroke-width="3">
+                    <line x1="420" y1="14" x2="420" y2="4"/>
+                    <line x1="420" y1="96" x2="420" y2="106"/>
+                    <line x1="379" y1="55" x2="369" y2="55"/>
+                    <line x1="461" y1="55" x2="471" y2="55"/>
+                </g>
+
+                <path d="M0 235 Q90 190 170 235 L170 320 L0 320"
+                      fill="#69b96b"/>
+                <path d="M170 235 Q290 220 500 245 L500 320 L170 320"
+                      fill="#299ed1"/>
+
+                <path d="M70 100
+                         C45 80 75 55 100 68
+                         C108 38 160 40 170 75
+                         C205 65 222 100 196 117
+                         L90 117 C65 117 55 105 70 100"
+                      fill="white" stroke="#aac8da" stroke-width="2"/>
+
+                <g fill="none" stroke="#168dcc" stroke-width="4"
+                   marker-end="url(#waterArrow)">
+                    <path d="M125 145 Q110 185 115 215"/>
+                    <path d="M220 220 Q275 180 305 135"/>
+                    <path d="M350 105 Q335 65 295 70"/>
+                    <path d="M295 125 Q270 160 245 195"/>
+                </g>
+
+                <g fill="#185c83" font-size="13" font-weight="bold">
+                    <text x="58" y="35">Condensation</text>
+                    <text x="65" y="175">Precipitation</text>
+                    <text x="255" y="115">Evaporation</text>
+                    <text x="275" y="205">Collection</text>
+                    <text x="23" y="285" fill="white">Land</text>
+                    <text x="365" y="285" fill="white">Ocean</text>
+                </g>
+
+                <path d="M40 232 L95 180 L145 232"
+                      fill="#8caa79" stroke="#648c5a" stroke-width="3"/>
+                <path d="M40 232 L95 180 L145 232"
+                      fill="none" stroke="#648c5a" stroke-width="2"/>
+
+            </svg>
+
+            <div class="diagram-caption">
+                Evaporation → Condensation → Precipitation → Collection
+            </div>
+        </div>
+
+        <div class="diagram-card">
+            <h3>2. A River's Journey</h3>
+            <p>
+                A river changes from its upper course to its middle
+                and lower course as it moves towards its mouth.
+            </p>
+
+            <svg viewBox="0 0 500 320"
+                 xmlns="http://www.w3.org/2000/svg"
+                 role="img"
+                 aria-label="Diagram showing a river from source to mouth">
+
+                <rect width="500" height="320" rx="12" fill="#eef7ff"/>
+
+                <path d="M0 210 L65 75 L125 160 L180 185
+                         L240 215 L300 230 L360 245 L500 250
+                         L500 320 L0 320 Z"
+                      fill="#9cba83"/>
+
+                <path d="M0 210 L65 75 L125 160"
+                      fill="none" stroke="#73995f" stroke-width="4"/>
+
+                <path d="M65 75
+                         Q115 135 155 180
+                         Q210 210 260 215
+                         Q320 220 350 235
+                         Q390 250 440 260"
+                      fill="none" stroke="#269ed0" stroke-width="13"
+                      stroke-linecap="round"/>
+
+                <path d="M440 260 Q465 260 500 270"
+                      fill="none" stroke="#269ed0" stroke-width="16"/>
+
+                <g fill="#234c38" font-size="13" font-weight="bold">
+                    <text x="25" y="48">Source</text>
+                    <text x="160" y="130">Upper course</text>
+                    <text x="270" y="180">Middle course</text>
+                    <text x="380" y="210">Lower course</text>
+                    <text x="415" y="300">Mouth</text>
+                </g>
+
+                <g stroke="#234c38" stroke-width="1.5">
+                    <line x1="60" y1="53" x2="65" y2="80"/>
+                    <line x1="210" y1="138" x2="190" y2="190"/>
+                    <line x1="320" y1="187" x2="320" y2="224"/>
+                    <line x1="435" y1="215" x2="445" y2="260"/>
+                </g>
+
+                <path d="M65 75 L40 105 L85 105 Z"
+                      fill="#e7f3fa" stroke="#73995f" stroke-width="2"/>
+
+            </svg>
+
+            <div class="diagram-caption">
+                Source → Upper Course → Middle Course → Lower Course → Mouth
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="tip">
+    <h3>💡 Geography Study Tip</h3>
+    <p>
+        Do not only memorize geographical definitions. Practise
+        drawing and labelling diagrams, explaining each process
+        in your own words and connecting what you learn to
+        examples from Kenya.
+    </p>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 HolidayHub. Learn Today, Explore Tomorrow.</p>
+    <p>Learn Today, Explore Tomorrow.</p>
+</footer>
+
+</body>
+</html>

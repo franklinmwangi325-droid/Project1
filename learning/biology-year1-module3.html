@@ -1,0 +1,792 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biology Year 1 Module 3 | HolidayHub</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f3f8f4;
+      color: #24352b;
+      line-height: 1.7;
+    }
+
+    nav {
+      background: #14532d;
+      color: white;
+      padding: 16px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+      font-weight: bold;
+    }
+
+    nav a:hover { color: #bbf7d0; }
+
+    .hero {
+      padding: 75px 8%;
+      color: white;
+      background: linear-gradient(120deg, #064e3b, #16a34a);
+    }
+
+    .hero small {
+      letter-spacing: 2px;
+      font-weight: bold;
+      color: #bbf7d0;
+    }
+
+    .hero h1 {
+      font-size: clamp(30px, 5vw, 46px);
+      margin: 12px 0;
+    }
+
+    .hero p { max-width: 720px; }
+
+    .container {
+      width: 88%;
+      max-width: 1250px;
+      margin: 35px auto;
+    }
+
+    .overview {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 18px;
+      margin-bottom: 35px;
+    }
+
+    .card {
+      background: white;
+      padding: 22px;
+      border-radius: 14px;
+      box-shadow: 0 4px 15px #0000000a;
+      border-bottom: 4px solid #22c55e;
+    }
+
+    .card h3 { color: #15803d; }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 245px 1fr;
+      gap: 25px;
+      align-items: start;
+    }
+
+    aside {
+      background: white;
+      padding: 22px;
+      border-radius: 14px;
+      position: sticky;
+      top: 85px;
+      box-shadow: 0 4px 15px #0000000a;
+    }
+
+    aside h3 {
+      color: #166534;
+      margin-bottom: 12px;
+    }
+
+    aside a {
+      display: block;
+      text-decoration: none;
+      color: #405b49;
+      padding: 7px 0;
+      border-bottom: 1px solid #edf3ee;
+      font-size: 14px;
+    }
+
+    aside a:hover {
+      color: #16a34a;
+      padding-left: 5px;
+    }
+
+    .lesson {
+      background: white;
+      padding: 30px;
+      border-radius: 14px;
+      margin-bottom: 24px;
+      box-shadow: 0 4px 15px #00000008;
+    }
+
+    .lesson h2 {
+      color: #166534;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #dcfce7;
+      padding-bottom: 10px;
+    }
+
+    .lesson h3 {
+      color: #15803d;
+      margin: 20px 0 8px;
+    }
+
+    ul, ol { margin: 10px 0 15px 25px; }
+
+    li { margin-bottom: 6px; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 18px 0;
+    }
+
+    th, td {
+      border: 1px solid #dce8df;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background: #dcfce7;
+      color: #14532d;
+    }
+
+    tr:nth-child(even) { background: #f8fcf9; }
+
+    .note {
+      background: #ecfdf3;
+      border-left: 5px solid #16a34a;
+      padding: 17px;
+      border-radius: 8px;
+      margin: 18px 0;
+    }
+
+    .warning {
+      background: #fff7ed;
+      border-left: 5px solid #f59e0b;
+      padding: 17px;
+      border-radius: 8px;
+      margin: 18px 0;
+    }
+
+    .diagram {
+      background: #f7fcf8;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      margin: 20px 0;
+      overflow-x: auto;
+    }
+
+    .diagram svg {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .video {
+      display: inline-block;
+      background: #166534;
+      color: white;
+      text-decoration: none;
+      padding: 11px 17px;
+      border-radius: 8px;
+      margin: 8px 5px 8px 0;
+    }
+
+    .video:hover { background: #15803d; }
+
+    details {
+      background: #f0fdf4;
+      padding: 15px;
+      border-radius: 9px;
+      margin: 12px 0;
+      border: 1px solid #dcfce7;
+    }
+
+    summary {
+      color: #166534;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    details p { margin-top: 12px; }
+
+    .next {
+      display: inline-block;
+      background: #15803d;
+      color: white;
+      text-decoration: none;
+      padding: 13px 20px;
+      border-radius: 8px;
+      margin: 12px 8px 0 0;
+    }
+
+    .next:hover { background: #14532d; }
+
+    footer {
+      background: #14532d;
+      color: white;
+      padding: 28px;
+      text-align: center;
+      margin-top: 45px;
+    }
+
+    @media(max-width: 850px) {
+      .layout { grid-template-columns: 1fr; }
+      aside { position: static; }
+      nav { flex-direction: column; gap: 10px; }
+      nav a { margin: 0 7px; }
+      .container { width: 94%; }
+      .lesson { padding: 20px; }
+    }
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <h2>🌿 HolidayHub</h2>
+  <div>
+    <a href="../index.html">Home</a>
+    <a href="../courses/biology.html">Biology</a>
+    <a href="../years/biology-year1.html">Year 1</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <small>BIOLOGY • YEAR 1 • MODULE 3</small>
+  <h1>Nutrition in Plants and Animals</h1>
+  <p>
+    Discover how living organisms obtain and use nutrients.
+    Explore photosynthesis, feeding methods, digestion and
+    the importance of a balanced diet.
+  </p>
+</header>
+
+<div class="container">
+
+  <section class="overview">
+    <div class="card">
+      <h3>📗 Topic</h3>
+      <p>Nutrition</p>
+    </div>
+    <div class="card">
+      <h3>🎯 Level</h3>
+      <p>Biology Year 1</p>
+    </div>
+    <div class="card">
+      <h3>🌱 Focus</h3>
+      <p>Plants and animals</p>
+    </div>
+    <div class="card">
+      <h3>📝 Practice</h3>
+      <p>Revision and questions</p>
+    </div>
+  </section>
+
+  <div class="layout">
+
+    <aside>
+      <h3>Module Contents</h3>
+      <a href="#intro">1. Introduction</a>
+      <a href="#nutrition">2. Types of Nutrition</a>
+      <a href="#photosynthesis">3. Photosynthesis</a>
+      <a href="#leaf">4. Leaf Adaptations</a>
+      <a href="#factors">5. Factors Affecting Photosynthesis</a>
+      <a href="#animals">6. Animal Nutrition</a>
+      <a href="#food">7. Food Classes</a>
+      <a href="#digestion">8. Digestion</a>
+      <a href="#videos">9. Video Lessons</a>
+      <a href="#practice">10. Practice Questions</a>
+      <a href="#revision">11. Revision</a>
+    </aside>
+
+    <main>
+
+      <section class="lesson" id="intro">
+        <h2>1. Introduction to Nutrition</h2>
+
+        <p>
+          Nutrition is the process by which living organisms obtain
+          and use nutrients for energy, growth, repair and maintenance
+          of their bodies.
+        </p>
+
+        <h3>Why is Nutrition Important?</h3>
+        <ul>
+          <li>Provides energy for life processes.</li>
+          <li>Supports growth and development.</li>
+          <li>Repairs worn-out tissues.</li>
+          <li>Maintains healthy body functions.</li>
+          <li>Supports reproduction and other biological processes.</li>
+        </ul>
+
+        <div class="note">
+          <strong>Key idea:</strong> All living organisms need nutrients,
+          but different organisms obtain them in different ways.
+        </div>
+      </section>
+
+      <section class="lesson" id="nutrition">
+        <h2>2. Types of Nutrition</h2>
+
+        <h3>A. Autotrophic Nutrition</h3>
+        <p>
+          Autotrophic nutrition is a mode of nutrition in which organisms
+          manufacture their own organic food from simple inorganic
+          substances.
+        </p>
+
+        <p>Examples include green plants and some bacteria.</p>
+
+        <h3>B. Heterotrophic Nutrition</h3>
+        <p>
+          Heterotrophic nutrition is a mode of nutrition in which
+          organisms obtain ready-made organic food from other organisms.
+        </p>
+
+        <table>
+          <tr>
+            <th>Mode</th>
+            <th>Meaning</th>
+            <th>Example</th>
+          </tr>
+          <tr>
+            <td>Holozoic</td>
+            <td>Taking in and digesting solid or liquid food.</td>
+            <td>Humans, lions</td>
+          </tr>
+          <tr>
+            <td>Saprophytic</td>
+            <td>Feeding on dead and decaying organic matter.</td>
+            <td>Many fungi</td>
+          </tr>
+          <tr>
+            <td>Parasitic</td>
+            <td>Obtaining nutrients from a living host.</td>
+            <td>Tapeworm</td>
+          </tr>
+        </table>
+      </section>
+
+      <section class="lesson" id="photosynthesis">
+        <h2>3. Photosynthesis</h2>
+
+        <p>
+          Photosynthesis is the process by which green plants use
+          light energy to manufacture glucose from carbon dioxide
+          and water, releasing oxygen as a by-product.
+        </p>
+
+        <div class="diagram">
+          <h3>Photosynthesis Process</h3>
+
+          <svg viewBox="0 0 620 330" role="img"
+            aria-label="Simplified photosynthesis process diagram">
+
+            <circle cx="85" cy="75" r="40" fill="#facc15"/>
+            <g stroke="#eab308" stroke-width="5">
+              <path d="M85 15 V0 M85 135 V150 M25 75 H10 M145 75 H160"/>
+              <path d="M42 32 L28 18 M128 118 L142 132 M128 32 L142 18"/>
+            </g>
+
+            <path d="M260 120 Q350 25 455 115 Q350 220 260 120"
+              fill="#86efac" stroke="#15803d" stroke-width="4"/>
+            <path d="M270 120 L445 115" stroke="#166534" stroke-width="4"/>
+
+            <g fill="#166534" font-size="16" font-weight="bold">
+              <text x="35" y="175">Sunlight</text>
+              <text x="290" y="250">Green leaf</text>
+            </g>
+
+            <g fill="#2563eb" font-size="15" font-weight="bold">
+              <text x="15" y="235">Water</text>
+              <text x="15" y="260">from roots</text>
+            </g>
+
+            <g fill="#15803d" font-size="15" font-weight="bold">
+              <text x="465" y="65">Carbon</text>
+              <text x="465" y="85">dioxide</text>
+              <text x="465" y="185">Oxygen</text>
+              <text x="465" y="205">released</text>
+            </g>
+
+            <path d="M110 85 L235 115" stroke="#eab308"
+              stroke-width="3" stroke-dasharray="7 5"/>
+            <path d="M110 240 L255 155" stroke="#2563eb"
+              stroke-width="3" stroke-dasharray="7 5"/>
+            <path d="M455 80 L410 110" stroke="#15803d"
+              stroke-width="3" stroke-dasharray="7 5"/>
+            <path d="M410 155 L465 185" stroke="#15803d"
+              stroke-width="3" stroke-dasharray="7 5"/>
+
+            <text x="300" y="305" fill="#14532d" font-size="17"
+              font-weight="bold">Glucose is produced</text>
+          </svg>
+
+          <p><strong>Illustration:</strong> Inputs and products of photosynthesis.</p>
+        </div>
+
+        <h3>Word Equation</h3>
+        <div class="note">
+          Carbon dioxide + Water
+          <br>
+          <strong>— light energy and chlorophyll → Glucose + Oxygen</strong>
+        </div>
+
+        <h3>Chemical Equation</h3>
+        <p>
+          6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂
+        </p>
+
+        <h3>Requirements for Photosynthesis</h3>
+        <ol>
+          <li>Light energy.</li>
+          <li>Chlorophyll.</li>
+          <li>Carbon dioxide.</li>
+          <li>Water.</li>
+        </ol>
+
+        <h3>Importance of Photosynthesis</h3>
+        <ul>
+          <li>Produces organic food for plants.</li>
+          <li>Provides food for other organisms indirectly.</li>
+          <li>Releases oxygen into the atmosphere.</li>
+          <li>Removes carbon dioxide from the atmosphere.</li>
+        </ul>
+      </section>
+
+      <section class="lesson" id="leaf">
+        <h2>4. Adaptations of Leaves for Photosynthesis</h2>
+
+        <p>
+          Leaves are specialized structures that make photosynthesis
+          efficient.
+        </p>
+
+        <table>
+          <tr>
+            <th>Adaptation</th>
+            <th>Importance</th>
+          </tr>
+          <tr>
+            <td>Broad, flat surface</td>
+            <td>Provides a large surface area for absorbing light.</td>
+          </tr>
+          <tr>
+            <td>Thin structure</td>
+            <td>Allows gases to diffuse over a short distance.</td>
+          </tr>
+          <tr>
+            <td>Chloroplasts</td>
+            <td>Contain chlorophyll for absorbing light.</td>
+          </tr>
+          <tr>
+            <td>Stomata</td>
+            <td>Allow gaseous exchange.</td>
+          </tr>
+          <tr>
+            <td>Veins</td>
+            <td>Transport water and manufactured food.</td>
+          </tr>
+        </table>
+
+        <div class="note">
+          <strong>Remember:</strong> Stomata are tiny pores found
+          mainly on the lower surface of many leaves.
+        </div>
+      </section>
+
+      <section class="lesson" id="factors">
+        <h2>5. Factors Affecting Photosynthesis</h2>
+
+        <p>The rate of photosynthesis is influenced by several factors:</p>
+
+        <ul>
+          <li><strong>Light intensity:</strong> Increasing light intensity can increase the rate until another factor becomes limiting.</li>
+          <li><strong>Carbon dioxide concentration:</strong> More carbon dioxide can increase the rate up to a limit.</li>
+          <li><strong>Temperature:</strong> Photosynthesis is controlled by enzymes and is affected by temperature.</li>
+          <li><strong>Water availability:</strong> Water shortage can reduce photosynthesis.</li>
+          <li><strong>Chlorophyll:</strong> Chlorophyll is needed to absorb light energy.</li>
+        </ul>
+
+        <div class="warning">
+          A limiting factor is a factor that is in short supply and
+          restricts the rate of a process.
+        </div>
+      </section>
+
+      <section class="lesson" id="animals">
+        <h2>6. Animal Nutrition</h2>
+
+        <p>
+          Animals depend on other organisms for food. Their feeding
+          structures and diets differ according to their way of life.
+        </p>
+
+        <h3>Types of Animals Based on Diet</h3>
+
+        <table>
+          <tr>
+            <th>Group</th>
+            <th>Food</th>
+            <th>Examples</th>
+          </tr>
+          <tr>
+            <td>Herbivores</td>
+            <td>Plants</td>
+            <td>Cow, goat, rabbit</td>
+          </tr>
+          <tr>
+            <td>Carnivores</td>
+            <td>Other animals</td>
+            <td>Lion, eagle</td>
+          </tr>
+          <tr>
+            <td>Omnivores</td>
+            <td>Plants and animals</td>
+            <td>Human, pig</td>
+          </tr>
+        </table>
+
+        <h3>Adaptations of Feeding Structures</h3>
+
+        <ul>
+          <li>Herbivores often have broad molars for grinding plant material.</li>
+          <li>Carnivores often have sharp canine teeth for gripping and tearing food.</li>
+          <li>Omnivores generally have different types of teeth for processing varied foods.</li>
+        </ul>
+      </section>
+
+      <section class="lesson" id="food">
+        <h2>7. Classes of Food and Their Functions</h2>
+
+        <table>
+          <tr>
+            <th>Food Class</th>
+            <th>Function</th>
+            <th>Sources</th>
+          </tr>
+          <tr>
+            <td>Carbohydrates</td>
+            <td>Main source of energy.</td>
+            <td>Rice, maize, potatoes</td>
+          </tr>
+          <tr>
+            <td>Proteins</td>
+            <td>Growth and repair of tissues.</td>
+            <td>Beans, eggs, fish</td>
+          </tr>
+          <tr>
+            <td>Fats and oils</td>
+            <td>Energy storage and insulation.</td>
+            <td>Avocado, nuts, oils</td>
+          </tr>
+          <tr>
+            <td>Vitamins</td>
+            <td>Help regulate body processes.</td>
+            <td>Fruits and vegetables</td>
+          </tr>
+          <tr>
+            <td>Mineral salts</td>
+            <td>Support bones, blood and other functions.</td>
+            <td>Milk, vegetables, meat</td>
+          </tr>
+          <tr>
+            <td>Water</td>
+            <td>Transport, chemical reactions and temperature regulation.</td>
+            <td>Drinking water and foods</td>
+          </tr>
+          <tr>
+            <td>Fibre</td>
+            <td>Helps movement of food through the digestive tract.</td>
+            <td>Whole grains, fruits, vegetables</td>
+          </tr>
+        </table>
+
+        <h3>Balanced Diet</h3>
+        <p>
+          A balanced diet contains all essential nutrients in appropriate
+          proportions to meet the body's needs.
+        </p>
+
+        <div class="note">
+          A balanced diet varies with age, activity, health and other
+          individual needs.
+        </div>
+      </section>
+
+      <section class="lesson" id="digestion">
+        <h2>8. Introduction to Digestion</h2>
+
+        <p>
+          Digestion is the breakdown of large, insoluble food molecules
+          into smaller, soluble molecules that can be absorbed.
+        </p>
+
+        <h3>Types of Digestion</h3>
+
+        <ul>
+          <li><strong>Mechanical digestion:</strong> Physical breakdown of food into smaller pieces, such as chewing.</li>
+          <li><strong>Chemical digestion:</strong> Breakdown of complex food molecules by enzymes.</li>
+        </ul>
+
+        <h3>Parts of the Human Digestive System</h3>
+
+        <ol>
+          <li><strong>Mouth:</strong> Food is chewed and mixed with saliva.</li>
+          <li><strong>Oesophagus:</strong> Moves food to the stomach by peristalsis.</li>
+          <li><strong>Stomach:</strong> Churns food and begins protein digestion.</li>
+          <li><strong>Small intestine:</strong> Completes much digestion and absorbs nutrients.</li>
+          <li><strong>Large intestine:</strong> Absorbs water and salts.</li>
+          <li><strong>Rectum:</strong> Temporarily stores faeces.</li>
+          <li><strong>Anus:</strong> Allows removal of faeces.</li>
+        </ol>
+
+        <div class="note">
+          <strong>Important:</strong> Most absorption of digested
+          nutrients takes place in the small intestine.
+        </div>
+      </section>
+
+      <section class="lesson" id="videos">
+        <h2>9. Video Lessons</h2>
+
+        <p>Explore these topics using the video resources below:</p>
+
+        <a class="video" target="_blank" rel="noopener"
+          href="https://www.youtube.com/results?search_query=photosynthesis+biology+lesson">
+          ▶ Photosynthesis
+        </a>
+
+        <a class="video" target="_blank" rel="noopener"
+          href="https://www.youtube.com/results?search_query=leaf+adaptations+for+photosynthesis">
+          ▶ Leaf Adaptations
+        </a>
+
+        <a class="video" target="_blank" rel="noopener"
+          href="https://www.youtube.com/results?search_query=classes+of+food+biology">
+          ▶ Classes of Food
+        </a>
+
+        <a class="video" target="_blank" rel="noopener"
+          href="https://www.youtube.com/results?search_query=human+digestive+system+biology">
+          ▶ Human Digestive System
+        </a>
+      </section>
+
+      <section class="lesson" id="practice">
+        <h2>10. Practice Questions</h2>
+
+        <p>Try answering each question before revealing the answer.</p>
+
+        <details>
+          <summary>1. Define nutrition.</summary>
+          <p>Nutrition is the process by which organisms obtain and use nutrients.</p>
+        </details>
+
+        <details>
+          <summary>2. Differentiate between autotrophic and heterotrophic nutrition.</summary>
+          <p>
+            Autotrophic organisms manufacture their own organic food,
+            while heterotrophic organisms obtain ready-made organic food
+            from other organisms.
+          </p>
+        </details>
+
+        <details>
+          <summary>3. Write the word equation for photosynthesis.</summary>
+          <p>Carbon dioxide + Water → Glucose + Oxygen, in the presence of light and chlorophyll.</p>
+        </details>
+
+        <details>
+          <summary>4. State four requirements for photosynthesis.</summary>
+          <p>Light, chlorophyll, carbon dioxide and water.</p>
+        </details>
+
+        <details>
+          <summary>5. Give three adaptations of leaves for photosynthesis.</summary>
+          <p>Broad surface, thin structure and presence of chloroplasts.</p>
+        </details>
+
+        <details>
+          <summary>6. Name the three main dietary groups of animals.</summary>
+          <p>Herbivores, carnivores and omnivores.</p>
+        </details>
+
+        <details>
+          <summary>7. State two functions of proteins.</summary>
+          <p>Growth and repair of body tissues.</p>
+        </details>
+
+        <details>
+          <summary>8. What is digestion?</summary>
+          <p>
+            Digestion is the breakdown of large, insoluble food molecules
+            into smaller, soluble molecules that can be absorbed.
+          </p>
+        </details>
+
+        <details>
+          <summary>9. Where does most nutrient absorption occur?</summary>
+          <p>In the small intestine.</p>
+        </details>
+      </section>
+
+      <section class="lesson" id="revision">
+        <h2>11. Module Revision Checklist</h2>
+
+        <p>Before proceeding, make sure you can:</p>
+
+        <ul>
+          <li>Explain the meaning of nutrition.</li>
+          <li>Distinguish between autotrophic and heterotrophic nutrition.</li>
+          <li>Explain photosynthesis and write its equation.</li>
+          <li>Describe adaptations of leaves.</li>
+          <li>Identify factors affecting photosynthesis.</li>
+          <li>Classify animals according to their diets.</li>
+          <li>Identify classes of food and their functions.</li>
+          <li>Describe the basic process of digestion.</li>
+        </ul>
+
+        <div class="note">
+          <strong>Well done!</strong> You have completed Biology
+          Year 1 Module 3. Revise the notes and attempt the questions
+          before moving forward.
+        </div>
+
+        <a class="next" href="biology-year1-module2.html">
+          ← Previous Module
+        </a>
+
+        <a class="next" href="biology-year1-module4.html">
+          Continue to Module 4 →
+        </a>
+
+        <a class="next" href="../years/biology-year1.html">
+          All Year 1 Modules
+        </a>
+      </section>
+
+    </main>
+  </div>
+</div>
+
+<footer>
+  <h3>🌿 HolidayHub</h3>
+  <p>Learn Anywhere, Grow Everywhere.</p>
+  <p>© 2026 HolidayHub</p>
+</footer>
+
+</body>
+</html>

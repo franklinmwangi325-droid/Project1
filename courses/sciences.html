@@ -1,0 +1,488 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sciences | HolidayHub</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6fb;
+    color: #19334d;
+}
+
+/* NAVBAR */
+.navbar {
+    background: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 15px rgba(0,0,0,.05);
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #079688;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #19334d;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #079688;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(120deg, #102d4a, #087f78);
+    color: white;
+    padding: 85px 10%;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero-tag {
+    color: #8ff0d4;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+.hero p {
+    font-size: 17px;
+    color: #e0eeee;
+    line-height: 1.8;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 28px;
+    padding: 14px 25px;
+    background: white;
+    color: #087f78;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* INTRO */
+.intro {
+    text-align: center;
+    padding: 65px 8% 30px;
+}
+
+.intro h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.intro p {
+    color: #64748b;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* SUBJECT GRID */
+.subjects {
+    padding: 35px 8% 80px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.subject-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 7px 25px rgba(0,0,0,.06);
+    transition: .3s;
+}
+
+.subject-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,.12);
+}
+
+.subject-banner {
+    height: 190px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 85px;
+}
+
+.biology-banner {
+    background: linear-gradient(135deg,#d8f5e4,#8ed5aa);
+}
+
+.chemistry-banner {
+    background: linear-gradient(135deg,#e0e7ff,#9daef5);
+}
+
+.physics-banner {
+    background: linear-gradient(135deg,#ffedcf,#ffc77d);
+}
+
+.subject-info {
+    padding: 27px;
+}
+
+.subject-info h3 {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.subject-info p {
+    color: #64748b;
+    line-height: 1.7;
+    font-size: 14px;
+    min-height: 70px;
+}
+
+.subject-info ul {
+    padding-left: 20px;
+    margin: 18px 0;
+    color: #53677d;
+    line-height: 2;
+    font-size: 14px;
+}
+
+.subject-btn {
+    display: inline-block;
+    background: #07877e;
+    color: white;
+    padding: 13px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.subject-btn:hover {
+    background: #102d4a;
+}
+
+/* LEARNING PROCESS */
+.learning {
+    background: white;
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.learning h2 {
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.learning-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+
+.learning-item {
+    background: #f3f7fb;
+    padding: 25px 15px;
+    border-radius: 12px;
+}
+
+.learning-item .number {
+    font-size: 30px;
+    color: #07877e;
+    font-weight: bold;
+}
+
+.learning-item h3 {
+    margin: 12px 0;
+}
+
+.learning-item p {
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* FOOTER */
+footer {
+    background: #102d4a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer p {
+    color: #a9c2d1;
+    margin-top: 8px;
+}
+
+/* MOBILE */
+@media(max-width:900px) {
+    .subjects {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .learning-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width:600px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .subjects {
+        grid-template-columns: 1fr;
+    }
+
+    .learning-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+
+    <div class="logo">
+        Holiday<span>Hub</span>
+    </div>
+
+    <div class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="mathematics.html">Mathematics</a>
+        <a href="sciences.html">Sciences</a>
+    </div>
+
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+
+    <div class="hero-content">
+
+        <span class="hero-tag">
+            EXPLORE • DISCOVER • UNDERSTAND
+        </span>
+
+        <h1>Discover the World of Science</h1>
+
+        <p>
+            Explore the fascinating world of Biology,
+            Chemistry and Physics. Build scientific
+            knowledge, understand the world around you
+            and prepare confidently for your KCSE examinations.
+        </p>
+
+        <a href="#subjects" class="hero-btn">
+            Explore Science Subjects →
+        </a>
+
+    </div>
+
+</header>
+
+<!-- INTRODUCTION -->
+<section class="intro" id="subjects">
+
+    <h2>Explore Our Science Subjects</h2>
+
+    <p>
+        Choose a subject below to begin your learning journey.
+        Each subject is organized into four years of learning,
+        with structured modules and interactive resources.
+    </p>
+
+</section>
+
+<!-- SUBJECT CARDS -->
+<section class="subjects">
+
+    <!-- BIOLOGY -->
+    <div class="subject-card">
+
+        <div class="subject-banner biology-banner">
+            🧬
+        </div>
+
+        <div class="subject-info">
+
+            <h3>Biology</h3>
+
+            <p>
+                Discover living organisms, their structures,
+                functions, relationships and the processes
+                that sustain life.
+            </p>
+
+            <ul>
+                <li>Cell Biology</li>
+                <li>Human Physiology</li>
+                <li>Genetics and Evolution</li>
+                <li>Ecology</li>
+            </ul>
+
+            <a href="biology.html" class="subject-btn">
+                Explore Biology →
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- CHEMISTRY -->
+    <div class="subject-card">
+
+        <div class="subject-banner chemistry-banner">
+            ⚗️
+        </div>
+
+        <div class="subject-info">
+
+            <h3>Chemistry</h3>
+
+            <p>
+                Understand matter, its composition,
+                properties, chemical reactions and
+                transformations.
+            </p>
+
+            <ul>
+                <li>Atomic Structure</li>
+                <li>Chemical Bonding</li>
+                <li>Acids and Bases</li>
+                <li>Organic Chemistry</li>
+            </ul>
+
+            <a href="chemistry.html" class="subject-btn">
+                Explore Chemistry →
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- PHYSICS -->
+    <div class="subject-card">
+
+        <div class="subject-banner physics-banner">
+            ⚡
+        </div>
+
+        <div class="subject-info">
+
+            <h3>Physics</h3>
+
+            <p>
+                Explore the laws of nature, energy,
+                motion and the physical principles
+                behind everyday technology.
+            </p>
+
+            <ul>
+                <li>Mechanics</li>
+                <li>Electricity</li>
+                <li>Waves and Optics</li>
+                <li>Modern Physics</li>
+            </ul>
+
+            <a href="physics.html" class="subject-btn">
+                Explore Physics →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- LEARNING STRUCTURE -->
+<section class="learning">
+
+    <h2>How Your Learning Journey Works</h2>
+
+    <div class="learning-grid">
+
+        <div class="learning-item">
+            <div class="number">01</div>
+            <h3>Choose Subject</h3>
+            <p>Select Biology, Chemistry or Physics.</p>
+        </div>
+
+        <div class="learning-item">
+            <div class="number">02</div>
+            <h3>Select Year</h3>
+            <p>Choose Year 1, 2, 3 or 4.</p>
+        </div>
+
+        <div class="learning-item">
+            <div class="number">03</div>
+            <h3>Study Modules</h3>
+            <p>Learn through notes, examples and videos.</p>
+        </div>
+
+        <div class="learning-item">
+            <div class="number">04</div>
+            <h3>Practise & Revise</h3>
+            <p>Test your understanding and prepare for KCSE.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <h3>HolidayHub</h3>
+
+    <p>Making Learning Accessible and Enjoyable.</p>
+
+    <p>Sciences | Biology | Chemistry | Physics</p>
+
+</footer>
+
+</body>
+</html>

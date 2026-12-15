@@ -1,0 +1,830 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biology Year 1 Module 4 | HolidayHub</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f8f4;
+  color: #24352b;
+  line-height: 1.7;
+}
+
+nav {
+  background: #14532d;
+  color: white;
+  padding: 16px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+  font-weight: bold;
+}
+
+nav a:hover { color: #bbf7d0; }
+
+.hero {
+  background: linear-gradient(120deg, #064e3b, #16a34a);
+  color: white;
+  padding: 75px 8%;
+}
+
+.hero small {
+  color: #bbf7d0;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: clamp(30px, 5vw, 46px);
+  margin: 12px 0;
+}
+
+.hero p { max-width: 750px; }
+
+.container {
+  width: 88%;
+  max-width: 1250px;
+  margin: 35px auto;
+}
+
+.overview {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 18px;
+  margin-bottom: 35px;
+}
+
+.card {
+  background: white;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px #0000000a;
+  border-bottom: 4px solid #22c55e;
+}
+
+.card h3 { color: #15803d; }
+
+.layout {
+  display: grid;
+  grid-template-columns: 245px 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+aside {
+  background: white;
+  padding: 22px;
+  border-radius: 14px;
+  position: sticky;
+  top: 85px;
+  box-shadow: 0 4px 15px #0000000a;
+}
+
+aside h3 {
+  color: #166534;
+  margin-bottom: 12px;
+}
+
+aside a {
+  display: block;
+  text-decoration: none;
+  color: #405b49;
+  padding: 7px 0;
+  border-bottom: 1px solid #edf3ee;
+  font-size: 14px;
+}
+
+aside a:hover {
+  color: #16a34a;
+  padding-left: 5px;
+}
+
+.lesson {
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 15px #00000008;
+}
+
+.lesson h2 {
+  color: #166534;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #dcfce7;
+  padding-bottom: 10px;
+}
+
+.lesson h3 {
+  color: #15803d;
+  margin: 20px 0 8px;
+}
+
+ul, ol { margin: 10px 0 15px 25px; }
+li { margin-bottom: 6px; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 18px 0;
+}
+
+th, td {
+  border: 1px solid #dce8df;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background: #dcfce7;
+  color: #14532d;
+}
+
+tr:nth-child(even) { background: #f8fcf9; }
+
+.note {
+  background: #ecfdf3;
+  border-left: 5px solid #16a34a;
+  padding: 17px;
+  border-radius: 8px;
+  margin: 18px 0;
+}
+
+.warning {
+  background: #fff7ed;
+  border-left: 5px solid #f59e0b;
+  padding: 17px;
+  border-radius: 8px;
+  margin: 18px 0;
+}
+
+.diagram {
+  background: #f7fcf8;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  margin: 20px 0;
+  overflow-x: auto;
+}
+
+.diagram svg {
+  max-width: 100%;
+  height: auto;
+}
+
+.video {
+  display: inline-block;
+  background: #166534;
+  color: white;
+  text-decoration: none;
+  padding: 11px 17px;
+  border-radius: 8px;
+  margin: 8px 5px 8px 0;
+}
+
+.video:hover { background: #15803d; }
+
+details {
+  background: #f0fdf4;
+  padding: 15px;
+  border-radius: 9px;
+  margin: 12px 0;
+  border: 1px solid #dcfce7;
+}
+
+summary {
+  color: #166534;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+details p { margin-top: 12px; }
+
+.next {
+  display: inline-block;
+  background: #15803d;
+  color: white;
+  text-decoration: none;
+  padding: 13px 20px;
+  border-radius: 8px;
+  margin: 12px 8px 0 0;
+}
+
+.next:hover { background: #14532d; }
+
+footer {
+  background: #14532d;
+  color: white;
+  padding: 28px;
+  text-align: center;
+  margin-top: 45px;
+}
+
+@media(max-width: 850px) {
+  .layout { grid-template-columns: 1fr; }
+  aside { position: static; }
+  nav { flex-direction: column; gap: 10px; }
+  nav a { margin: 0 7px; }
+  .container { width: 94%; }
+  .lesson { padding: 20px; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h2>🌿 HolidayHub</h2>
+  <div>
+    <a href="../index.html">Home</a>
+    <a href="../courses/biology.html">Biology</a>
+    <a href="../years/biology-year1.html">Year 1</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <small>BIOLOGY • YEAR 1 • MODULE 4</small>
+  <h1>Transport in Plants and Animals</h1>
+  <p>
+    Discover how plants and animals move essential substances
+    around their bodies. Explore transport tissues, blood,
+    circulation and the human heart.
+  </p>
+</header>
+
+<div class="container">
+
+<section class="overview">
+  <div class="card">
+    <h3>📗 Topic</h3>
+    <p>Transport Systems</p>
+  </div>
+  <div class="card">
+    <h3>🎯 Level</h3>
+    <p>Biology Year 1</p>
+  </div>
+  <div class="card">
+    <h3>🌱 Focus</h3>
+    <p>Plants and animals</p>
+  </div>
+  <div class="card">
+    <h3>📝 Practice</h3>
+    <p>Questions and revision</p>
+  </div>
+</section>
+
+<div class="layout">
+
+<aside>
+  <h3>Module Contents</h3>
+  <a href="#intro">1. Introduction</a>
+  <a href="#plants">2. Transport in Plants</a>
+  <a href="#xylem">3. Xylem and Phloem</a>
+  <a href="#transpiration">4. Transpiration</a>
+  <a href="#animals">5. Transport in Animals</a>
+  <a href="#blood">6. Components of Blood</a>
+  <a href="#heart">7. The Human Heart</a>
+  <a href="#circulation">8. Blood Circulation</a>
+  <a href="#videos">9. Video Lessons</a>
+  <a href="#practice">10. Practice Questions</a>
+  <a href="#revision">11. Revision</a>
+</aside>
+
+<main>
+
+<section class="lesson" id="intro">
+<h2>1. Introduction to Transport</h2>
+
+<p>
+Transport is the movement of substances from one part of an
+organism to another. Living organisms need transport systems
+to distribute useful substances and remove waste products.
+</p>
+
+<h3>Why is Transport Important?</h3>
+<ul>
+  <li>Moves water and mineral salts to different parts of plants.</li>
+  <li>Supplies oxygen and nutrients to body cells.</li>
+  <li>Removes carbon dioxide and other waste products.</li>
+  <li>Helps maintain suitable conditions inside organisms.</li>
+</ul>
+
+<div class="note">
+<strong>Remember:</strong> Large multicellular organisms need
+specialized transport systems because diffusion alone is too
+slow to supply all their cells.
+</div>
+</section>
+
+<section class="lesson" id="plants">
+<h2>2. Transport in Plants</h2>
+
+<p>
+Plants absorb water and mineral salts from the soil through
+their roots. These substances are transported to other parts
+of the plant.
+</p>
+
+<h3>Materials Transported in Plants</h3>
+<ul>
+  <li>Water: Required for photosynthesis and other processes.</li>
+  <li>Mineral salts: Needed for healthy growth and development.</li>
+  <li>Manufactured food: Distributed from leaves to other plant parts.</li>
+</ul>
+
+<h3>Transport Tissues</h3>
+<p>Plants have two main transport tissues:</p>
+<ul>
+  <li><strong>Xylem:</strong> Transports water and mineral salts mainly upwards from roots.</li>
+  <li><strong>Phloem:</strong> Transports manufactured organic substances around the plant.</li>
+</ul>
+</section>
+
+<section class="lesson" id="xylem">
+<h2>3. Xylem and Phloem</h2>
+
+<table>
+<tr>
+  <th>Xylem</th>
+  <th>Phloem</th>
+</tr>
+<tr>
+  <td>Transports water and mineral salts.</td>
+  <td>Transports sugars and other organic substances.</td>
+</tr>
+<tr>
+  <td>Movement is mainly upwards.</td>
+  <td>Movement can occur in different directions.</td>
+</tr>
+<tr>
+  <td>Most conducting cells are dead at maturity.</td>
+  <td>Conducting sieve tube elements are living cells.</td>
+</tr>
+<tr>
+  <td>Also provides mechanical support.</td>
+  <td>Associated with companion cells.</td>
+</tr>
+</table>
+
+<div class="diagram">
+<h3>Movement Through Plant Transport Tissues</h3>
+
+<svg viewBox="0 0 600 390" role="img"
+aria-label="Simplified plant showing xylem and phloem">
+
+<rect x="265" y="55" width="70" height="250" rx="15"
+fill="#bbf7d0" stroke="#166534" stroke-width="3"/>
+
+<path d="M300 305 L300 350 M300 350 L250 375 M300 350 L350 375"
+stroke="#a16207" stroke-width="8" fill="none"/>
+
+<path d="M300 180 Q220 130 170 90"
+stroke="#16a34a" stroke-width="12" fill="none"/>
+<path d="M300 180 Q380 130 430 90"
+stroke="#16a34a" stroke-width="12" fill="none"/>
+
+<path d="M300 285 L300 90"
+stroke="#2563eb" stroke-width="6" fill="none"/>
+<path d="M300 90 L290 110 M300 90 L310 110"
+stroke="#2563eb" stroke-width="4" fill="none"/>
+
+<path d="M310 150 L310 280"
+stroke="#ca8a04" stroke-width="6" fill="none"/>
+<path d="M310 280 L300 265 M310 280 L320 265"
+stroke="#ca8a04" stroke-width="4" fill="none"/>
+
+<g fill="#14532d" font-size="16" font-weight="bold">
+<text x="30" y="35">Leaves</text>
+<text x="20" y="75">Food is made here</text>
+<text x="380" y="35">Phloem</text>
+<text x="380" y="60">Food transport</text>
+<text x="365" y="220">Xylem</text>
+<text x="365" y="245">Water transport</text>
+<text x="230" y="385">Roots</text>
+</g>
+
+</svg>
+
+<p>Simplified illustration of transport in a plant.</p>
+</div>
+
+<div class="note">
+<strong>Exam tip:</strong> Remember the key difference:
+xylem transports water and mineral salts, while phloem
+transports manufactured food.
+</div>
+</section>
+
+<section class="lesson" id="transpiration">
+<h2>4. Transpiration</h2>
+
+<p>
+Transpiration is the loss of water vapour from the aerial
+parts of a plant, mainly through the stomata of leaves.
+</p>
+
+<h3>Importance of Transpiration</h3>
+<ul>
+  <li>Helps create a transpiration pull that draws water upwards.</li>
+  <li>Helps cool the plant.</li>
+  <li>Supports the movement of water and mineral salts.</li>
+</ul>
+
+<h3>Factors Affecting Transpiration</h3>
+<table>
+<tr>
+  <th>Factor</th>
+  <th>Effect</th>
+</tr>
+<tr>
+  <td>High temperature</td>
+  <td>Usually increases transpiration.</td>
+</tr>
+<tr>
+  <td>High humidity</td>
+  <td>Usually reduces transpiration.</td>
+</tr>
+<tr>
+  <td>Wind</td>
+  <td>Usually increases transpiration by removing moist air.</td>
+</tr>
+<tr>
+  <td>Light intensity</td>
+  <td>Often increases transpiration as stomata open in light.</td>
+</tr>
+</table>
+
+<div class="warning">
+Transpiration is not the same as water absorption.
+Absorption takes place mainly through the roots, while
+transpiration is water loss from aerial plant surfaces.
+</div>
+</section>
+
+<section class="lesson" id="animals">
+<h2>5. Transport in Animals</h2>
+
+<p>
+Animals use circulatory systems to move substances around
+their bodies. In humans, the circulatory system consists
+mainly of the heart, blood and blood vessels.
+</p>
+
+<h3>Main Components</h3>
+<ul>
+  <li><strong>Heart:</strong> Pumps blood around the body.</li>
+  <li><strong>Blood:</strong> Carries oxygen, nutrients and waste products.</li>
+  <li><strong>Blood vessels:</strong> Provide pathways through which blood flows.</li>
+</ul>
+
+<h3>Types of Blood Vessels</h3>
+
+<table>
+<tr>
+  <th>Blood Vessel</th>
+  <th>Function</th>
+  <th>Important Feature</th>
+</tr>
+<tr>
+  <td>Arteries</td>
+  <td>Carry blood away from the heart.</td>
+  <td>Thick, elastic walls.</td>
+</tr>
+<tr>
+  <td>Veins</td>
+  <td>Carry blood towards the heart.</td>
+  <td>Often contain valves.</td>
+</tr>
+<tr>
+  <td>Capillaries</td>
+  <td>Allow exchange of substances with tissues.</td>
+  <td>Walls are one cell thick.</td>
+</tr>
+</table>
+
+<div class="note">
+<strong>Important:</strong> Arteries carry blood away from
+the heart, while veins carry blood towards the heart.
+This distinction is based on direction, not oxygen content.
+</div>
+</section>
+
+<section class="lesson" id="blood">
+<h2>6. Components of Blood</h2>
+
+<p>
+Blood is a fluid connective tissue made up of plasma and
+different types of blood cells.
+</p>
+
+<table>
+<tr>
+  <th>Component</th>
+  <th>Function</th>
+</tr>
+<tr>
+  <td>Red blood cells</td>
+  <td>Transport oxygen using haemoglobin.</td>
+</tr>
+<tr>
+  <td>White blood cells</td>
+  <td>Defend the body against pathogens.</td>
+</tr>
+<tr>
+  <td>Platelets</td>
+  <td>Help blood clotting.</td>
+</tr>
+<tr>
+  <td>Plasma</td>
+  <td>Transports dissolved substances and distributes heat.</td>
+</tr>
+</table>
+
+<h3>Functions of Blood</h3>
+<ul>
+  <li>Transport of oxygen and nutrients.</li>
+  <li>Removal of carbon dioxide and metabolic wastes.</li>
+  <li>Defence against disease-causing organisms.</li>
+  <li>Distribution of heat around the body.</li>
+  <li>Prevention of excessive blood loss through clotting.</li>
+</ul>
+</section>
+
+<section class="lesson" id="heart">
+<h2>7. The Human Heart</h2>
+
+<p>
+The heart is a muscular organ that pumps blood through
+the circulatory system. It has four chambers.
+</p>
+
+<h3>The Four Chambers</h3>
+<ol>
+  <li>Right atrium.</li>
+  <li>Right ventricle.</li>
+  <li>Left atrium.</li>
+  <li>Left ventricle.</li>
+</ol>
+
+<div class="diagram">
+<h3>Simplified Four-Chamber Heart</h3>
+
+<svg viewBox="0 0 520 390" role="img"
+aria-label="Simplified diagram of the four chambers of the human heart">
+
+<rect x="60" y="70" width="170" height="115" rx="18"
+fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<rect x="60" y="205" width="170" height="115" rx="18"
+fill="#93c5fd" stroke="#2563eb" stroke-width="3"/>
+
+<rect x="290" y="70" width="170" height="115" rx="18"
+fill="#fecaca" stroke="#dc2626" stroke-width="3"/>
+<rect x="290" y="205" width="170" height="115" rx="18"
+fill="#fca5a5" stroke="#dc2626" stroke-width="3"/>
+
+<g font-size="17" font-weight="bold" text-anchor="middle">
+<text x="145" y="125" fill="#1e40af">Right</text>
+<text x="145" y="150" fill="#1e40af">Atrium</text>
+<text x="145" y="260" fill="#1e40af">Right</text>
+<text x="145" y="285" fill="#1e40af">Ventricle</text>
+
+<text x="375" y="125" fill="#991b1b">Left</text>
+<text x="375" y="150" fill="#991b1b">Atrium</text>
+<text x="375" y="260" fill="#991b1b">Left</text>
+<text x="375" y="285" fill="#991b1b">Ventricle</text>
+</g>
+
+<g stroke="#166534" stroke-width="4" fill="none">
+<path d="M145 185 V205"/>
+<path d="M375 185 V205"/>
+</g>
+
+<g fill="#14532d" font-size="15" text-anchor="middle">
+<text x="260" y="30">Simplified chamber layout</text>
+<text x="260" y="365">Diagram is schematic, not anatomically scaled</text>
+</g>
+</svg>
+</div>
+
+<h3>Heart Valves</h3>
+<p>
+Valves prevent the backward flow of blood and help maintain
+one-way movement through the heart.
+</p>
+
+<div class="note">
+The left ventricle has a thicker muscular wall than the
+right ventricle because it pumps blood to the whole body.
+</div>
+</section>
+
+<section class="lesson" id="circulation">
+<h2>8. Blood Circulation</h2>
+
+<p>
+Humans have double circulation. This means blood passes
+through the heart twice during one complete circuit of
+the body.
+</p>
+
+<h3>Pulmonary Circulation</h3>
+<p>
+Blood travels from the right side of the heart to the lungs
+for gas exchange and returns to the left side of the heart.
+</p>
+
+<h3>Systemic Circulation</h3>
+<p>
+Blood travels from the left side of the heart to the rest
+of the body and returns to the right side.
+</p>
+
+<div class="diagram">
+<h3>Double Circulation</h3>
+
+<svg viewBox="0 0 600 350" role="img"
+aria-label="Simplified double circulation diagram">
+
+<rect x="30" y="100" width="150" height="90" rx="15"
+fill="#fecaca" stroke="#dc2626" stroke-width="3"/>
+<rect x="420" y="100" width="150" height="90" rx="15"
+fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<rect x="225" y="10" width="150" height="75" rx="15"
+fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<rect x="225" y="250" width="150" height="75" rx="15"
+fill="#fef3c7" stroke="#ca8a04" stroke-width="3"/>
+
+<g fill="#14532d" font-size="17" font-weight="bold" text-anchor="middle">
+<text x="105" y="140">Lungs</text>
+<text x="105" y="163">Gas exchange</text>
+<text x="495" y="140">Body</text>
+<text x="495" y="163">Tissues</text>
+<text x="300" y="40">Right side</text>
+<text x="300" y="62">of heart</text>
+<text x="300" y="280">Left side</text>
+<text x="300" y="302">of heart</text>
+</g>
+
+<g stroke-width="5" fill="none">
+<path d="M225 50 L180 130" stroke="#2563eb"/>
+<path d="M180 160 L225 285" stroke="#dc2626"/>
+<path d="M375 285 L420 160" stroke="#dc2626"/>
+<path d="M420 130 L375 50" stroke="#2563eb"/>
+</g>
+
+<g fill="#166534" font-size="14" text-anchor="middle">
+<text x="195" y="95">Pulmonary</text>
+<text x="400" y="95">Systemic</text>
+</g>
+</svg>
+
+<p>Simplified overview of the two circulation pathways.</p>
+</div>
+
+<h3>Comparison</h3>
+<table>
+<tr>
+  <th>Pulmonary</th>
+  <th>Systemic</th>
+</tr>
+<tr>
+  <td>Between heart and lungs.</td>
+  <td>Between heart and body tissues.</td>
+</tr>
+<tr>
+  <td>Allows blood to gain oxygen and release carbon dioxide.</td>
+  <td>Supplies oxygen and nutrients to body tissues.</td>
+</tr>
+</table>
+</section>
+
+<section class="lesson" id="videos">
+<h2>9. Video Lessons</h2>
+<p>Explore these additional learning resources:</p>
+
+<a class="video" target="_blank" rel="noopener"
+href="https://www.youtube.com/results?search_query=transport+in+plants+xylem+phloem">
+▶ Transport in Plants</a>
+
+<a class="video" target="_blank" rel="noopener"
+href="https://www.youtube.com/results?search_query=transpiration+in+plants+biology">
+▶ Transpiration</a>
+
+<a class="video" target="_blank" rel="noopener"
+href="https://www.youtube.com/results?search_query=components+of+blood+biology">
+▶ Components of Blood</a>
+
+<a class="video" target="_blank" rel="noopener"
+href="https://www.youtube.com/results?search_query=human+heart+double+circulation">
+▶ Human Heart and Circulation</a>
+</section>
+
+<section class="lesson" id="practice">
+<h2>10. Practice Questions</h2>
+<p>Attempt each question before opening the answer.</p>
+
+<details>
+<summary>1. Define transport in living organisms.</summary>
+<p>Transport is the movement of substances from one part of an organism to another.</p>
+</details>
+
+<details>
+<summary>2. Name the two transport tissues in plants.</summary>
+<p>Xylem and phloem.</p>
+</details>
+
+<details>
+<summary>3. State two functions of xylem.</summary>
+<p>It transports water and mineral salts and provides mechanical support.</p>
+</details>
+
+<details>
+<summary>4. Define transpiration.</summary>
+<p>It is the loss of water vapour from the aerial parts of a plant, mainly through stomata.</p>
+</details>
+
+<details>
+<summary>5. Name the three main types of blood vessels.</summary>
+<p>Arteries, veins and capillaries.</p>
+</details>
+
+<details>
+<summary>6. State the function of red blood cells.</summary>
+<p>They transport oxygen using haemoglobin.</p>
+</details>
+
+<details>
+<summary>7. Name the four chambers of the human heart.</summary>
+<p>Right atrium, right ventricle, left atrium and left ventricle.</p>
+</details>
+
+<details>
+<summary>8. What is double circulation?</summary>
+<p>It is a circulation system in which blood passes through the heart twice during one complete circuit of the body.</p>
+</details>
+
+<details>
+<summary>9. Why are valves important in the heart?</summary>
+<p>They prevent the backward flow of blood.</p>
+</details>
+
+</section>
+
+<section class="lesson" id="revision">
+<h2>11. Module Revision Checklist</h2>
+
+<p>Before completing this module, make sure you can:</p>
+
+<ul>
+<li>Explain the importance of transport in living organisms.</li>
+<li>Differentiate between xylem and phloem.</li>
+<li>Explain transpiration and its influencing factors.</li>
+<li>Identify the main blood components and their functions.</li>
+<li>Describe the different blood vessels.</li>
+<li>Identify the four chambers of the human heart.</li>
+<li>Explain pulmonary and systemic circulation.</li>
+</ul>
+
+<div class="note">
+<strong>Congratulations!</strong> You have completed Biology
+Year 1 Module 4. Review your notes and practise the questions
+to strengthen your understanding.
+</div>
+
+<a class="next" href="biology-year1-module3.html">← Previous Module</a>
+<a class="next" href="../years/biology-year1.html">Back to Year 1 Modules</a>
+
+</section>
+
+</main>
+</div>
+</div>
+
+<footer>
+<h3>🌿 HolidayHub</h3>
+<p>Learn Anywhere, Grow Everywhere.</p>
+<p>© 2026 HolidayHub</p>
+</footer>
+
+</body>
+</html>

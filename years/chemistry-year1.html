@@ -1,0 +1,388 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chemistry Grade 10 | HolidayHub</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0fdf4;
+      color: #183b2b;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #064e3b, #16a34a);
+      color: white;
+      padding: 55px 8%;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 45px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .brand {
+      font-size: 22px;
+      letter-spacing: 1px;
+    }
+
+    .hero-content {
+      max-width: 750px;
+    }
+
+    .tag {
+      display: inline-block;
+      background: rgba(255,255,255,0.16);
+      padding: 7px 15px;
+      border-radius: 30px;
+      margin-bottom: 18px;
+      font-size: 13px;
+    }
+
+    h1 {
+      font-size: clamp(34px, 6vw, 55px);
+      line-height: 1.15;
+      margin-bottom: 18px;
+    }
+
+    .hero-content p {
+      color: #dcfce7;
+      font-size: 17px;
+      max-width: 650px;
+    }
+
+    main {
+      max-width: 1150px;
+      margin: auto;
+      padding: 45px 6%;
+    }
+
+    .intro {
+      background: white;
+      padding: 28px;
+      border-radius: 18px;
+      margin-bottom: 35px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    }
+
+    .intro h2 {
+      color: #166534;
+      margin-bottom: 12px;
+    }
+
+    .section-heading {
+      margin-bottom: 22px;
+    }
+
+    .section-heading h2 {
+      color: #14532d;
+      font-size: 27px;
+    }
+
+    .section-heading p {
+      color: #64748b;
+      margin-top: 5px;
+    }
+
+    .module-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .module-card {
+      background: white;
+      padding: 26px;
+      border-radius: 18px;
+      border: 1px solid #dcfce7;
+      box-shadow: 0 5px 18px rgba(0,0,0,0.04);
+      transition: 0.25s;
+    }
+
+    .module-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 25px rgba(22,163,74,0.12);
+    }
+
+    .module-number {
+      color: #16a34a;
+      font-weight: bold;
+      font-size: 13px;
+      letter-spacing: 1px;
+    }
+
+    .module-card h3 {
+      color: #14532d;
+      font-size: 21px;
+      margin: 10px 0;
+    }
+
+    .module-card p {
+      color: #64748b;
+      margin-bottom: 15px;
+    }
+
+    .topics {
+      padding-left: 20px;
+      margin-bottom: 22px;
+      color: #334155;
+    }
+
+    .topics li {
+      margin-bottom: 6px;
+    }
+
+    .module-card a {
+      display: inline-block;
+      background: #16a34a;
+      color: white;
+      text-decoration: none;
+      padding: 11px 19px;
+      border-radius: 9px;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+
+    .module-card a:hover {
+      background: #14532d;
+    }
+
+    .learning-info {
+      margin-top: 40px;
+      background: #dcfce7;
+      border-left: 5px solid #16a34a;
+      padding: 25px;
+      border-radius: 12px;
+    }
+
+    .learning-info h2 {
+      color: #14532d;
+      margin-bottom: 10px;
+    }
+
+    .learning-info ul {
+      padding-left: 20px;
+    }
+
+    .curriculum-note {
+      margin-top: 25px;
+      padding: 18px;
+      background: white;
+      border-radius: 12px;
+      color: #475569;
+      font-size: 14px;
+    }
+
+    footer {
+      background: #064e3b;
+      color: #dcfce7;
+      text-align: center;
+      padding: 25px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        padding: 35px 6%;
+      }
+
+      .module-grid {
+        grid-template-columns: 1fr;
+      }
+
+      main {
+        padding: 30px 5%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <a href="../courses/sciences.html">← Back to Sciences</a>
+      <div class="brand">HOLIDAYHUB</div>
+    </nav>
+
+    <div class="hero-content">
+      <span class="tag">SENIOR SCHOOL • GRADE 10</span>
+
+      <h1>Explore the World of Chemistry</h1>
+
+      <p>
+        Discover the materials around you, understand how matter behaves,
+        and explore the science behind everyday chemical processes.
+        Learn through organised notes, diagrams, videos and practice.
+      </p>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="intro">
+      <h2>Welcome to Grade 10 Chemistry</h2>
+
+      <p>
+        Chemistry is the branch of science that studies matter,
+        its composition, properties and the changes it undergoes.
+        In this course, you will explore atoms, elements, chemical
+        bonding, periodicity, acids, bases, salts and introductory
+        organic chemistry.
+      </p>
+    </section>
+
+    <section>
+      <div class="section-heading">
+        <h2>Your Learning Modules</h2>
+        <p>Choose a module below to begin your learning journey.</p>
+      </div>
+
+      <div class="module-grid">
+
+        <article class="module-card">
+          <span class="module-number">MODULE 01</span>
+
+          <h3>Chemistry Foundations</h3>
+
+          <p>
+            Build your understanding of Chemistry and discover
+            the structure of matter at the atomic level.
+          </p>
+
+          <ul class="topics">
+            <li>Introduction to Chemistry</li>
+            <li>Branches and applications of Chemistry</li>
+            <li>Structure of the atom</li>
+            <li>Isotopes and relative atomic mass</li>
+            <li>Energy levels and orbitals</li>
+            <li>Electron arrangement</li>
+          </ul>
+
+          <a href="../learning/chemistry-year1-module1.html">
+            Start Module →
+          </a>
+        </article>
+
+        <article class="module-card">
+          <span class="module-number">MODULE 02</span>
+
+          <h3>Periodic Table & Chemical Bonding</h3>
+
+          <p>
+            Understand how elements are organised and how
+            atoms combine to form substances.
+          </p>
+
+          <ul class="topics">
+            <li>Development of the Periodic Table</li>
+            <li>Groups and periods</li>
+            <li>Classification of elements</li>
+            <li>Ionic bonding</li>
+            <li>Covalent bonding</li>
+            <li>Metallic bonding</li>
+          </ul>
+
+          <a href="../learning/chemistry-year1-module2.html">
+            Start Module →
+          </a>
+        </article>
+
+        <article class="module-card">
+          <span class="module-number">MODULE 03</span>
+
+          <h3>Periodicity</h3>
+
+          <p>
+            Explore patterns in the properties of elements
+            and learn how these properties change across
+            the Periodic Table.
+          </p>
+
+          <ul class="topics">
+            <li>Periodic trends</li>
+            <li>Atomic size</li>
+            <li>Ionisation energy</li>
+            <li>Electronegativity</li>
+            <li>Metallic and non-metallic character</li>
+          </ul>
+
+          <a href="../learning/chemistry-year1-module3.html">
+            Start Module →
+          </a>
+        </article>
+
+        <article class="module-card">
+          <span class="module-number">MODULE 04</span>
+
+          <h3>Acids, Bases, Salts & Organic Chemistry</h3>
+
+          <p>
+            Study the properties of acids and bases, how salts
+            are introduced, and the foundations of organic chemistry.
+          </p>
+
+          <ul class="topics">
+            <li>Properties of acids and bases</li>
+            <li>Indicators and the pH scale</li>
+            <li>Introduction to salts</li>
+            <li>Neutralisation concepts</li>
+            <li>Introduction to organic chemistry</li>
+          </ul>
+
+          <a href="../learning/chemistry-year1-module4.html">
+            Start Module →
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="learning-info">
+      <h2>How to Learn on HolidayHub</h2>
+
+      <ul>
+        <li>Read the lesson notes carefully.</li>
+        <li>Study the diagrams and examples.</li>
+        <li>Watch the recommended learning videos.</li>
+        <li>Attempt the practice questions.</li>
+        <li>Check your answers and revise difficult topics.</li>
+      </ul>
+    </section>
+
+    <div class="curriculum-note">
+      <strong>Curriculum alignment:</strong>
+      This course is organised around the KICD Grade 10 Chemistry
+      curriculum design. The four modules are HolidayHub's learning
+      arrangement of the official sub-strands, not official KICD module titles.
+    </div>
+
+  </main>
+
+  <footer>
+    <p>HOLIDAYHUB © 2026</p>
+    <p>Learn • Explore • Grow</p>
+  </footer>
+
+</body>
+</html>

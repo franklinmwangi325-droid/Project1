@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Year 4 Mathematics | HolidayHub</title>
+
+    <link rel="stylesheet" href="../style.css" />
+
+    <style>
+      .year-hero {
+        background: linear-gradient(120deg, #102d4a, #087f78);
+        color: white;
+        padding: 65px 10%;
+      }
+
+      .year-hero h1 {
+        font-size: 40px;
+        margin-bottom: 15px;
+      }
+
+      .year-hero p {
+        font-size: 17px;
+      }
+
+      .modules-section {
+        padding: 55px 10%;
+        background: #f4f7fb;
+      }
+
+      .modules-section h2 {
+        text-align: center;
+        margin-bottom: 35px;
+        color: #102d4a;
+      }
+
+      .module-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+      }
+
+      .module-card {
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+        transition: 0.3s;
+      }
+
+      .module-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      }
+
+      .module-number {
+        color: #087f78;
+        font-weight: bold;
+        font-size: 14px;
+      }
+
+      .module-card h3 {
+        color: #102d4a;
+        margin: 15px 0;
+        font-size: 23px;
+      }
+
+      .module-card p {
+        color: #64748b;
+        line-height: 1.7;
+      }
+
+      .module-card ul {
+        color: #475569;
+        line-height: 2;
+        padding-left: 20px;
+        margin: 15px 0;
+      }
+
+      .module-btn {
+        display: inline-block;
+        margin-top: 15px;
+        padding: 12px 22px;
+        background: #087f78;
+        color: white;
+        text-decoration: none;
+        border-radius: 7px;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+
+      .module-btn:hover {
+        background: #102d4a;
+      }
+
+      .year-footer {
+        background: #102d4a;
+        color: white;
+        text-align: center;
+        padding: 20px;
+      }
+
+      @media (max-width: 768px) {
+        .module-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .year-hero h1 {
+          font-size: 30px;
+        }
+
+        .year-hero,
+        .modules-section {
+          padding: 40px 6%;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="logo">Holiday<span>Hub</span></div>
+
+      <div class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="../courses/mathematics.html">Courses</a>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="year-hero">
+      <h1>Mathematics - Year 4</h1>
+
+      <p>
+        Your final learning journey. Master advanced mathematical concepts,
+        practise challenging problems and prepare for your KCSE examinations.
+      </p>
+    </section>
+
+    <!-- Modules -->
+    <section class="modules-section">
+      <h2>Explore Year 4 Modules</h2>
+
+      <div class="module-grid">
+        <!-- Module 1 -->
+        <div class="module-card">
+          <span class="module-number">MODULE 01</span>
+
+          <h3>Matrices & Statistics</h3>
+
+          <p>
+            Master advanced matrix operations, transformations and statistical
+            analysis.
+          </p>
+
+          <ul>
+            <li>Matrices and Transformations</li>
+            <li>Statistics II</li>
+            <li>Variance and Standard Deviation</li>
+          </ul>
+
+          <a href="../learning/year4-matrices.html" class="module-btn">
+            Start Learning →
+          </a>
+        </div>
+
+        <!-- Module 2 -->
+        <div class="module-card">
+          <span class="module-number">MODULE 02</span>
+
+          <h3>Geometry & Trigonometry</h3>
+
+          <p>
+            Explore geometric relationships and advanced trigonometric
+            applications.
+          </p>
+
+          <ul>
+            <li>Loci</li>
+            <li>Trigonometry III</li>
+            <li>Three Dimensional Geometry</li>
+          </ul>
+
+          <a href="../learning/year4-geometry.html" class="module-btn">
+            Start Learning →
+          </a>
+        </div>
+
+        <!-- Module 3 -->
+        <div class="module-card">
+          <span class="module-number">MODULE 03</span>
+
+          <h3>Navigation & Linear Programming</h3>
+
+          <p>
+            Apply mathematical reasoning to navigation and optimization
+            problems.
+          </p>
+
+          <ul>
+            <li>Longitudes and Latitudes</li>
+            <li>Linear Inequalities</li>
+            <li>Linear Programming</li>
+          </ul>
+
+          <a href="../learning/year4-navigation.html" class="module-btn">
+            Start Learning →
+          </a>
+        </div>
+
+        <!-- Module 4 -->
+        <div class="module-card">
+          <span class="module-number">MODULE 04</span>
+
+          <h3>Calculus & KCSE Revision</h3>
+
+          <p>
+            Understand calculus concepts and strengthen your examination skills.
+          </p>
+
+          <ul>
+            <li>Differentiation</li>
+            <li>Area Approximation</li>
+            <li>Integration</li>
+            <li>KCSE Revision</li>
+          </ul>
+
+          <a href="../learning/year4-calculus.html" class="module-btn">
+            Start Learning →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="year-footer">
+      <p>HolidayHub | Mathematics Year 4</p>
+    </footer>
+  </body>
+</html>

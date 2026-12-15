@@ -1,0 +1,656 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biology Year 1 - Module 2 | HolidayHub</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f8f5;
+      color: #24352b;
+      line-height: 1.7;
+    }
+
+    nav {
+      background: #14532d;
+      color: white;
+      padding: 16px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+      font-weight: bold;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #14532d, #16a34a);
+      color: white;
+      padding: 65px 8%;
+    }
+
+    .hero h1 {
+      font-size: 38px;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      max-width: 700px;
+    }
+
+    .container {
+      width: 85%;
+      max-width: 1200px;
+      margin: 35px auto;
+    }
+
+    .overview {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 18px;
+      margin-bottom: 35px;
+    }
+
+    .card {
+      background: white;
+      padding: 22px;
+      border-radius: 12px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+    }
+
+    .card h3 {
+      color: #15803d;
+      margin-bottom: 8px;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 25px;
+    }
+
+    aside {
+      background: white;
+      padding: 22px;
+      border-radius: 12px;
+      height: fit-content;
+      position: sticky;
+      top: 90px;
+    }
+
+    aside h3 {
+      color: #166534;
+      margin-bottom: 12px;
+    }
+
+    aside a {
+      display: block;
+      color: #355342;
+      text-decoration: none;
+      padding: 7px 0;
+    }
+
+    aside a:hover {
+      color: #16a34a;
+    }
+
+    .lesson {
+      background: white;
+      padding: 28px;
+      border-radius: 12px;
+      margin-bottom: 22px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+    }
+
+    .lesson h2 {
+      color: #166534;
+      margin-bottom: 14px;
+    }
+
+    .lesson h3 {
+      color: #15803d;
+      margin: 18px 0 8px;
+    }
+
+    ul, ol {
+      margin-left: 25px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 18px 0;
+    }
+
+    th, td {
+      border: 1px solid #dce8df;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background: #dcfce7;
+      color: #14532d;
+    }
+
+    .note {
+      background: #ecfdf3;
+      border-left: 5px solid #16a34a;
+      padding: 15px;
+      margin: 18px 0;
+      border-radius: 6px;
+    }
+
+    .diagram {
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    .diagram svg {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .video {
+      display: inline-block;
+      background: #166534;
+      color: white;
+      padding: 10px 16px;
+      border-radius: 7px;
+      text-decoration: none;
+      margin-top: 8px;
+    }
+
+    details {
+      background: #f0fdf4;
+      padding: 14px;
+      margin: 12px 0;
+      border-radius: 8px;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: bold;
+      color: #166534;
+    }
+
+    .next {
+      display: inline-block;
+      background: #15803d;
+      color: white;
+      padding: 13px 22px;
+      text-decoration: none;
+      border-radius: 8px;
+      margin-top: 15px;
+    }
+
+    footer {
+      text-align: center;
+      background: #14532d;
+      color: white;
+      padding: 25px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 800px) {
+      .layout {
+        grid-template-columns: 1fr;
+      }
+
+      aside {
+        position: static;
+      }
+
+      nav {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      nav a {
+        margin: 0 7px;
+      }
+
+      .hero h1 {
+        font-size: 29px;
+      }
+
+      .container {
+        width: 92%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <h2>HolidayHub</h2>
+  <div>
+    <a href="../index.html">Home</a>
+    <a href="../courses/biology.html">Biology</a>
+    <a href="../years/biology-year1.html">Year 1</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <p>BIOLOGY • YEAR 1 • MODULE 2</p>
+  <h1>The Cell: Structure and Functions</h1>
+  <p>
+    Explore the basic unit of life, discover cell structures,
+    and understand how plant and animal cells perform their functions.
+  </p>
+</header>
+
+<div class="container">
+
+  <section class="overview">
+    <div class="card">
+      <h3>📘 Topic</h3>
+      <p>Cell Biology</p>
+    </div>
+
+    <div class="card">
+      <h3>🎯 Level</h3>
+      <p>Year 1</p>
+    </div>
+
+    <div class="card">
+      <h3>🧠 Learning</h3>
+      <p>Notes, diagrams and activities</p>
+    </div>
+
+    <div class="card">
+      <h3>📝 Practice</h3>
+      <p>Revision questions</p>
+    </div>
+  </section>
+
+  <div class="layout">
+
+    <aside>
+      <h3>Module Contents</h3>
+      <a href="#intro">1. Introduction</a>
+      <a href="#theory">2. Cell Theory</a>
+      <a href="#structures">3. Cell Structures</a>
+      <a href="#plant">4. Plant Cells</a>
+      <a href="#animal">5. Animal Cells</a>
+      <a href="#comparison">6. Comparison</a>
+      <a href="#movement">7. Movement Across Membranes</a>
+      <a href="#videos">8. Video Lessons</a>
+      <a href="#practice">9. Practice Questions</a>
+      <a href="#revision">10. Revision</a>
+    </aside>
+
+    <main>
+
+      <section class="lesson" id="intro">
+        <h2>1. Introduction to the Cell</h2>
+
+        <p>
+          A cell is the basic structural and functional unit of a living
+          organism. All living organisms are made up of one or more cells.
+        </p>
+
+        <h3>Types of Organisms Based on Cell Number</h3>
+
+        <ul>
+          <li><strong>Unicellular organisms:</strong> Organisms made up of one cell, such as Amoeba and bacteria.</li>
+          <li><strong>Multicellular organisms:</strong> Organisms made up of many cells, such as humans and plants.</li>
+        </ul>
+
+        <div class="note">
+          <strong>Remember:</strong> A cell is the smallest unit that can
+          carry out all the basic processes of life.
+        </div>
+      </section>
+
+      <section class="lesson" id="theory">
+        <h2>2. Cell Theory</h2>
+
+        <p>Cell theory is based on three major principles:</p>
+
+        <ol>
+          <li>All living organisms are made up of one or more cells.</li>
+          <li>The cell is the basic unit of structure and function in living organisms.</li>
+          <li>All cells arise from pre-existing cells through cell division.</li>
+        </ol>
+
+        <h3>Importance of Cell Theory</h3>
+        <ul>
+          <li>It explains the basic organization of living organisms.</li>
+          <li>It helps scientists understand growth and reproduction.</li>
+          <li>It provides a foundation for studying diseases and body functions.</li>
+        </ul>
+      </section>
+
+      <section class="lesson" id="structures">
+        <h2>3. Cell Structures and Their Functions</h2>
+
+        <p>
+          Cells contain specialized structures called organelles.
+          Each organelle performs a particular function.
+        </p>
+
+        <table>
+          <tr>
+            <th>Cell Structure</th>
+            <th>Function</th>
+          </tr>
+          <tr>
+            <td>Cell membrane</td>
+            <td>Controls movement of substances into and out of the cell.</td>
+          </tr>
+          <tr>
+            <td>Cytoplasm</td>
+            <td>Contains organelles and is where many chemical reactions occur.</td>
+          </tr>
+          <tr>
+            <td>Nucleus</td>
+            <td>Contains genetic material and controls cell activities.</td>
+          </tr>
+          <tr>
+            <td>Mitochondrion</td>
+            <td>Site of aerobic respiration and energy release.</td>
+          </tr>
+          <tr>
+            <td>Ribosomes</td>
+            <td>Site of protein synthesis.</td>
+          </tr>
+          <tr>
+            <td>Vacuole</td>
+            <td>Stores cell sap and helps maintain turgidity in plant cells.</td>
+          </tr>
+          <tr>
+            <td>Chloroplast</td>
+            <td>Contains chlorophyll and is the site of photosynthesis.</td>
+          </tr>
+          <tr>
+            <td>Cell wall</td>
+            <td>Provides support and protection in plant cells.</td>
+          </tr>
+        </table>
+
+        <div class="note">
+          <strong>Study tip:</strong> Learn each organelle together with
+          its function. This makes it easier to answer biology questions.
+        </div>
+      </section>
+
+      <section class="lesson" id="plant">
+        <h2>4. Structure of a Plant Cell</h2>
+
+        <p>
+          Plant cells have a cell wall, cell membrane, cytoplasm,
+          nucleus, chloroplasts and a large permanent vacuole.
+        </p>
+
+        <div class="diagram">
+          <svg viewBox="0 0 600 380" role="img" aria-label="Simplified plant cell diagram">
+            <rect x="65" y="45" width="430" height="280" rx="35"
+              fill="#bbf7d0" stroke="#166534" stroke-width="9"/>
+            <rect x="82" y="62" width="396" height="246" rx="25"
+              fill="#f0fdf4" stroke="#16a34a" stroke-width="3"/>
+            <ellipse cx="270" cy="180" rx="105" ry="80"
+              fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+            <circle cx="180" cy="125" r="34"
+              fill="#c4b5fd" stroke="#6d28d9" stroke-width="3"/>
+            <circle cx="180" cy="125" r="10" fill="#6d28d9"/>
+            <rect x="365" y="95" width="65" height="25" rx="12"
+              fill="#86efac" stroke="#15803d" stroke-width="2"/>
+            <rect x="370" y="245" width="65" height="25" rx="12"
+              fill="#86efac" stroke="#15803d" stroke-width="2"/>
+            <g fill="#15803d" font-size="14" font-weight="bold">
+              <text x="95" y="25">Cell wall</text>
+              <text x="300" y="180">Large vacuole</text>
+              <text x="125" y="180">Nucleus</text>
+              <text x="365" y="85">Chloroplast</text>
+              <text x="360" y="295">Chloroplast</text>
+            </g>
+          </svg>
+          <p><strong>Simplified illustration of a plant cell.</strong></p>
+        </div>
+
+        <h3>Functions of Important Plant Cell Parts</h3>
+        <ul>
+          <li>Cell wall: Gives the cell a fixed shape and support.</li>
+          <li>Chloroplast: Absorbs light energy for photosynthesis.</li>
+          <li>Large vacuole: Stores cell sap and maintains turgidity.</li>
+        </ul>
+      </section>
+
+      <section class="lesson" id="animal">
+        <h2>5. Structure of an Animal Cell</h2>
+
+        <p>
+          Animal cells contain a cell membrane, cytoplasm, nucleus,
+          mitochondria and other organelles. They do not have a cell wall
+          or chloroplasts.
+        </p>
+
+        <div class="diagram">
+          <svg viewBox="0 0 500 340" role="img" aria-label="Simplified animal cell diagram">
+            <ellipse cx="245" cy="165" rx="185" ry="125"
+              fill="#fef3c7" stroke="#b45309" stroke-width="4"/>
+            <ellipse cx="220" cy="160" rx="60" ry="48"
+              fill="#c4b5fd" stroke="#6d28d9" stroke-width="3"/>
+            <circle cx="220" cy="160" r="15" fill="#6d28d9"/>
+            <ellipse cx="340" cy="115" rx="30" ry="15"
+              fill="#fca5a5" stroke="#dc2626" stroke-width="2"/>
+            <ellipse cx="330" cy="225" rx="30" ry="15"
+              fill="#fca5a5" stroke="#dc2626" stroke-width="2"/>
+            <g fill="#92400e" font-size="15" font-weight="bold">
+              <text x="170" y="30">Cell membrane</text>
+              <text x="165" y="235">Nucleus</text>
+              <text x="355" y="105">Mitochondrion</text>
+              <text x="350" y="255">Cytoplasm</text>
+            </g>
+          </svg>
+          <p><strong>Simplified illustration of an animal cell.</strong></p>
+        </div>
+
+        <div class="note">
+          Animal cells usually have a more irregular shape because
+          they lack a rigid cell wall.
+        </div>
+      </section>
+
+      <section class="lesson" id="comparison">
+        <h2>6. Differences Between Plant and Animal Cells</h2>
+
+        <table>
+          <tr>
+            <th>Plant Cell</th>
+            <th>Animal Cell</th>
+          </tr>
+          <tr>
+            <td>Has a cell wall.</td>
+            <td>Does not have a cell wall.</td>
+          </tr>
+          <tr>
+            <td>May contain chloroplasts.</td>
+            <td>Does not contain chloroplasts.</td>
+          </tr>
+          <tr>
+            <td>Usually has a large permanent vacuole.</td>
+            <td>May have small temporary vacuoles.</td>
+          </tr>
+          <tr>
+            <td>Often has a more regular shape.</td>
+            <td>Often has a more irregular shape.</td>
+          </tr>
+          <tr>
+            <td>Stores carbohydrates mainly as starch.</td>
+            <td>Stores carbohydrates mainly as glycogen.</td>
+          </tr>
+        </table>
+
+        <p>
+          Both plant and animal cells have a cell membrane, cytoplasm,
+          nucleus, mitochondria and ribosomes.
+        </p>
+      </section>
+
+      <section class="lesson" id="movement">
+        <h2>7. Movement of Substances Across Cell Membranes</h2>
+
+        <h3>Diffusion</h3>
+        <p>
+          Diffusion is the net movement of particles from a region
+          of higher concentration to a region of lower concentration.
+        </p>
+
+        <h3>Osmosis</h3>
+        <p>
+          Osmosis is the net movement of water molecules through a
+          selectively permeable membrane from a region of higher water
+          potential to a region of lower water potential.
+        </p>
+
+        <h3>Active Transport</h3>
+        <p>
+          Active transport is the movement of substances across a
+          membrane against their concentration gradient using energy.
+        </p>
+
+        <table>
+          <tr>
+            <th>Process</th>
+            <th>Energy Required?</th>
+            <th>Direction</th>
+          </tr>
+          <tr>
+            <td>Diffusion</td>
+            <td>No</td>
+            <td>Down concentration gradient</td>
+          </tr>
+          <tr>
+            <td>Osmosis</td>
+            <td>No</td>
+            <td>Down water potential gradient</td>
+          </tr>
+          <tr>
+            <td>Active transport</td>
+            <td>Yes</td>
+            <td>Against concentration gradient</td>
+          </tr>
+        </table>
+      </section>
+
+      <section class="lesson" id="videos">
+        <h2>8. Video Lessons</h2>
+        <p>Use these video searches to explore the topics further:</p>
+
+        <a class="video"
+          href="https://www.youtube.com/results?search_query=plant+and+animal+cell+biology"
+          target="_blank" rel="noopener">▶ Plant and Animal Cells</a>
+
+        <br><br>
+
+        <a class="video"
+          href="https://www.youtube.com/results?search_query=cell+organelles+and+their+functions"
+          target="_blank" rel="noopener">▶ Cell Organelles and Functions</a>
+
+        <br><br>
+
+        <a class="video"
+          href="https://www.youtube.com/results?search_query=diffusion+osmosis+active+transport+biology"
+          target="_blank" rel="noopener">▶ Diffusion, Osmosis and Active Transport</a>
+      </section>
+
+      <section class="lesson" id="practice">
+        <h2>9. Practice Questions</h2>
+
+        <details>
+          <summary>1. Define a cell.</summary>
+          <p>A cell is the basic structural and functional unit of life.</p>
+        </details>
+
+        <details>
+          <summary>2. State three principles of cell theory.</summary>
+          <p>
+            All organisms are made of cells; cells are the basic units
+            of life; and new cells arise from pre-existing cells.
+          </p>
+        </details>
+
+        <details>
+          <summary>3. What is the function of the nucleus?</summary>
+          <p>It contains genetic material and controls cell activities.</p>
+        </details>
+
+        <details>
+          <summary>4. Give two structures found in plant cells but not animal cells.</summary>
+          <p>Cell wall and chloroplasts.</p>
+        </details>
+
+        <details>
+          <summary>5. Differentiate between diffusion and osmosis.</summary>
+          <p>
+            Diffusion is the net movement of particles down a concentration
+            gradient. Osmosis is the net movement of water through a
+            selectively permeable membrane down a water potential gradient.
+          </p>
+        </details>
+
+        <details>
+          <summary>6. Why are mitochondria important?</summary>
+          <p>They are the site of aerobic respiration.</p>
+        </details>
+      </section>
+
+      <section class="lesson" id="revision">
+        <h2>10. Module Revision Checklist</h2>
+
+        <p>Before moving to the next module, make sure you can:</p>
+
+        <ul>
+          <li>Define a cell and explain cell theory.</li>
+          <li>Identify major cell organelles.</li>
+          <li>Explain the functions of cell structures.</li>
+          <li>Draw and label plant and animal cells.</li>
+          <li>Compare plant and animal cells.</li>
+          <li>Explain diffusion, osmosis and active transport.</li>
+        </ul>
+
+        <div class="note">
+          <strong>Congratulations!</strong> You have completed the
+          learning content for Biology Year 1 Module 2.
+        </div>
+
+        <a class="next" href="biology-year1-module3.html">
+          Continue to Module 3 →
+        </a>
+
+        <br>
+
+        <a class="next" href="../years/biology-year1.html">
+          Back to Year 1 Modules
+        </a>
+      </section>
+
+    </main>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 HolidayHub | Learn Anywhere, Grow Everywhere</p>
+</footer>
+
+</body>
+</html>

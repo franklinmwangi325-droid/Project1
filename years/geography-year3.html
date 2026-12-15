@@ -1,0 +1,402 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geography Year 3 | HolidayHub</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f3f8f4;
+      color: #263b2d;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #14532d;
+      color: white;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    header a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero {
+      padding: 65px 7%;
+      background: linear-gradient(120deg, #14532d, #27834a);
+      color: white;
+      text-align: center;
+    }
+
+    .hero .tag {
+      display: inline-block;
+      background: #d9f99d;
+      color: #14532d;
+      padding: 7px 17px;
+      border-radius: 30px;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .hero h1 {
+      font-size: clamp(32px, 5vw, 48px);
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: auto;
+      font-size: 17px;
+    }
+
+    .container {
+      width: 86%;
+      max-width: 1150px;
+      margin: 40px auto;
+    }
+
+    .intro {
+      background: white;
+      padding: 28px;
+      border-radius: 18px;
+      box-shadow: 0 5px 18px rgba(0,0,0,.06);
+      margin-bottom: 35px;
+    }
+
+    .intro h2, .section-title {
+      color: #14532d;
+      margin-bottom: 12px;
+    }
+
+    .diagram-card {
+      background: white;
+      padding: 24px;
+      border-radius: 18px;
+      margin-bottom: 35px;
+      box-shadow: 0 5px 18px rgba(0,0,0,.06);
+    }
+
+    .diagram-card svg {
+      width: 100%;
+      max-width: 700px;
+      display: block;
+      margin: 15px auto;
+    }
+
+    .diagram-card p {
+      text-align: center;
+      color: #52665a;
+    }
+
+    .module-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 23px;
+      margin-top: 25px;
+    }
+
+    .module-card {
+      background: white;
+      border-radius: 18px;
+      padding: 25px;
+      border: 1px solid #e0ebe2;
+      box-shadow: 0 5px 16px rgba(0,0,0,.05);
+      transition: .25s;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .module-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 25px rgba(20,83,45,.12);
+    }
+
+    .module-number {
+      width: 48px;
+      height: 48px;
+      background: #dcfce7;
+      color: #166534;
+      display: grid;
+      place-items: center;
+      border-radius: 13px;
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 16px;
+    }
+
+    .module-card h3 {
+      color: #14532d;
+      margin-bottom: 10px;
+      font-size: 20px;
+    }
+
+    .module-card ul {
+      padding-left: 20px;
+      margin: 12px 0 20px;
+      flex-grow: 1;
+    }
+
+    .module-card li {
+      margin-bottom: 5px;
+    }
+
+    .module-card a {
+      display: inline-block;
+      text-decoration: none;
+      color: white;
+      background: #16803d;
+      padding: 11px 17px;
+      border-radius: 9px;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    .module-card a:hover {
+      background: #14532d;
+    }
+
+    .learning-tips {
+      background: #e1f3e5;
+      padding: 28px;
+      border-radius: 18px;
+      margin-top: 40px;
+    }
+
+    .learning-tips h2 {
+      color: #14532d;
+      margin-bottom: 12px;
+    }
+
+    .learning-tips li {
+      margin: 8px 0 8px 22px;
+    }
+
+    footer {
+      background: #123d25;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 50px;
+    }
+
+    @media(max-width: 600px) {
+      header {
+        padding: 16px 5%;
+      }
+
+      .container {
+        width: 92%;
+      }
+
+      .hero {
+        padding: 48px 5%;
+      }
+
+      .intro, .diagram-card, .module-card {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🌍 HolidayHub</div>
+  <a href="../courses/geography.html">← Back to Geography</a>
+</header>
+
+<section class="hero">
+  <span class="tag">GRADE 12 • YEAR 3</span>
+  <h1>Geography Year 3</h1>
+  <p>
+    Discover advanced geographical skills, natural landscapes,
+    environmental processes and the activities that shape our world.
+  </p>
+</section>
+
+<main class="container">
+
+  <section class="intro">
+    <h2>Welcome to Year 3 Geography!</h2>
+    <p>
+      Welcome to your final year of Geography at HolidayHub.
+      This level explores practical geographical techniques,
+      natural systems and processes, and human and economic activities.
+    </p>
+    <p>
+      Learn through illustrated notes, labelled diagrams, Kenyan
+      examples, practical activities and revision questions.
+    </p>
+  </section>
+
+  <section class="diagram-card">
+    <h2 class="section-title">Explore the natural environment</h2>
+    <p>Geography helps us understand how land, water, climate and people are connected.</p>
+
+    <svg viewBox="0 0 700 280" role="img"
+      aria-label="Illustration showing mountains, river, lake, trees and settlement">
+      <rect width="700" height="280" rx="16" fill="#e7f4fb"/>
+      <circle cx="590" cy="48" r="28" fill="#f4ce62"/>
+
+      <path d="M0 185 L120 45 L220 180 L320 65 L450 190 L540 120 L700 185 V280 H0Z"
+        fill="#7ca47b"/>
+
+      <path d="M100 185 L120 45 L155 115 L130 95Z" fill="#fff"/>
+      <path d="M295 185 L320 65 L350 115 L325 98Z" fill="#fff"/>
+
+      <path d="M0 210 Q170 190 300 220 T700 210 V280 H0Z"
+        fill="#72b8d5"/>
+
+      <path d="M280 180 Q340 205 390 210 T510 225"
+        fill="none" stroke="#2786ae" stroke-width="12"/>
+
+      <g fill="#24613c">
+        <circle cx="70" cy="180" r="17"/>
+        <circle cx="540" cy="175" r="18"/>
+        <circle cx="625" cy="190" r="16"/>
+      </g>
+
+      <g fill="#b57c4d">
+        <rect x="570" y="185" width="30" height="25"/>
+        <path d="M565 185 L585 165 L605 185Z"/>
+        <rect x="620" y="198" width="28" height="22"/>
+        <path d="M616 198 L634 181 L652 198Z"/>
+      </g>
+
+      <g fill="#245c35" font-size="14" font-weight="bold">
+        <text x="95" y="25">Mountains</text>
+        <text x="340" y="255">River</text>
+        <text x="510" y="245">Settlement</text>
+      </g>
+    </svg>
+    <p>Illustrative landscape showing different geographical features.</p>
+  </section>
+
+  <h2 class="section-title">Your Year 3 learning modules</h2>
+  <p>Choose a module below to explore its lessons.</p>
+
+  <section class="module-grid">
+
+    <article class="module-card">
+      <div class="module-number">01</div>
+      <h3>Advanced Practical Geography</h3>
+      <p>Develop advanced skills in interpreting and presenting geographical information.</p>
+      <ul>
+        <li>Advanced map interpretation</li>
+        <li>Cross-sections and gradient</li>
+        <li>Statistical methods</li>
+        <li>Elementary surveying and GIS</li>
+      </ul>
+      <a href="../learning/geography-year3-module1.html">Explore Module 1 →</a>
+    </article>
+
+    <article class="module-card">
+      <div class="module-number">02</div>
+      <h3>Wind and Water in Arid Areas</h3>
+      <p>Understand how wind and running water shape dry environments.</p>
+      <ul>
+        <li>Arid and semi-arid environments</li>
+        <li>Wind erosion and transportation</li>
+        <li>Wind deposition and landforms</li>
+        <li>Water action in dry areas</li>
+      </ul>
+      <a href="../learning/geography-year3-module2.html">Explore Module 2 →</a>
+    </article>
+
+    <article class="module-card">
+      <div class="module-number">03</div>
+      <h3>Lakes and Oceans</h3>
+      <p>Explore inland water bodies and the major features of the oceans.</p>
+      <ul>
+        <li>Types and formation of lakes</li>
+        <li>Lake features and importance</li>
+        <li>Ocean floor features</li>
+        <li>Ocean movements and resources</li>
+      </ul>
+      <a href="../learning/geography-year3-module3.html">Explore Module 3 →</a>
+    </article>
+
+    <article class="module-card">
+      <div class="module-number">04</div>
+      <h3>Underground Water and Karst Landscapes</h3>
+      <p>Discover groundwater, limestone regions and underground features.</p>
+      <ul>
+        <li>Sources and movement of groundwater</li>
+        <li>Water table and aquifers</li>
+        <li>Limestone solution</li>
+        <li>Caves and karst landforms</li>
+      </ul>
+      <a href="../learning/geography-year3-module4.html">Explore Module 4 →</a>
+    </article>
+
+    <article class="module-card">
+      <div class="module-number">05</div>
+      <h3>Glaciation and Glacial Landforms</h3>
+      <p>Learn how glaciers shape highland and polar landscapes.</p>
+      <ul>
+        <li>Formation and movement of glaciers</li>
+        <li>Glacial erosion</li>
+        <li>Glacial transportation and deposition</li>
+        <li>Glacial landforms</li>
+      </ul>
+      <a href="../learning/geography-year3-module5.html">Explore Module 5 →</a>
+    </article>
+
+    <article class="module-card">
+      <div class="module-number">06</div>
+      <h3>Fishing, Trade and Settlement</h3>
+      <p>Understand how people use resources, exchange goods and organise settlements.</p>
+      <ul>
+        <li>Fishing activities and resources</li>
+        <li>Trade and its importance</li>
+        <li>Types and patterns of settlement</li>
+        <li>Urbanisation and its effects</li>
+      </ul>
+      <a href="../learning/geography-year3-module6.html">Explore Module 6 →</a>
+    </article>
+
+  </section>
+
+  <section class="learning-tips">
+    <h2>🌱 Tips for successful learning</h2>
+    <ul>
+      <li>Study one module at a time.</li>
+      <li>Draw and label geographical diagrams.</li>
+      <li>Use maps and atlases to practise interpretation.</li>
+      <li>Relate geographical concepts to examples in Kenya.</li>
+      <li>Attempt the revision questions after each lesson.</li>
+      <li>Keep a notebook for key definitions and diagrams.</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 HolidayHub | Learn, Explore and Grow 🌍</p>
+</footer>
+
+</body>
+</html>

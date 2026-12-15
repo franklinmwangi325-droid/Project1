@@ -1,0 +1,372 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geography | HolidayHub</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f8f5;
+            color: #24352b;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #ffffff;
+            padding: 18px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+        }
+
+        .logo {
+            color: #16834b;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        header a {
+            text-decoration: none;
+            color: #16834b;
+            font-weight: bold;
+        }
+
+        .hero {
+            margin: 35px auto;
+            width: 86%;
+            min-height: 330px;
+            border-radius: 22px;
+            padding: 55px;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(120deg, #075c38, #20a568);
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 650px;
+        }
+
+        .hero-tag {
+            display: inline-block;
+            background: rgba(255,255,255,0.17);
+            padding: 7px 15px;
+            border-radius: 30px;
+            margin-bottom: 18px;
+            font-size: 14px;
+        }
+
+        .hero h1 {
+            font-size: 43px;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 17px;
+            margin-bottom: 25px;
+            color: #e7fff0;
+        }
+
+        .hero-button {
+            display: inline-block;
+            background: white;
+            color: #087343;
+            padding: 12px 23px;
+            border-radius: 9px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .container {
+            width: 86%;
+            margin: 45px auto;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 28px;
+        }
+
+        .section-heading h2 {
+            color: #126b40;
+            font-size: 29px;
+            margin-bottom: 8px;
+        }
+
+        .section-heading p {
+            color: #6b7b70;
+        }
+
+        .intro {
+            background: white;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.04);
+            margin-bottom: 45px;
+        }
+
+        .intro h2 {
+            color: #126b40;
+            margin-bottom: 12px;
+        }
+
+        .year-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .year-card {
+            background: white;
+            padding: 27px;
+            border-radius: 16px;
+            border: 1px solid #e3eee6;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.04);
+            transition: 0.3s;
+        }
+
+        .year-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.09);
+        }
+
+        .year-icon {
+            font-size: 35px;
+            margin-bottom: 12px;
+        }
+
+        .year-card h3 {
+            color: #126b40;
+            font-size: 21px;
+            margin-bottom: 10px;
+        }
+
+        .year-card p {
+            color: #68776d;
+            margin-bottom: 20px;
+        }
+
+        .year-card a {
+            display: inline-block;
+            background: #16834b;
+            color: white;
+            text-decoration: none;
+            padding: 10px 18px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .topics {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin-top: 25px;
+        }
+
+        .topic {
+            background: #e8f4ec;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .topic h3 {
+            color: #126b40;
+            margin-bottom: 7px;
+        }
+
+        footer {
+            background: #123d2b;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 60px;
+        }
+
+        @media (max-width: 800px) {
+            .year-grid, .topics {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .hero {
+                padding: 35px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+        }
+
+        @media (max-width: 550px) {
+            header {
+                padding: 16px 5%;
+            }
+
+            .container, .hero {
+                width: 92%;
+            }
+
+            .hero {
+                padding: 28px;
+            }
+
+            .hero h1 {
+                font-size: 29px;
+            }
+
+            .year-grid, .topics {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">HolidayHub.</div>
+        <a href="../index.html">← Back to Home</a>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="hero-tag">HUMANITIES • GEOGRAPHY</span>
+
+            <h1>Explore Our Amazing World</h1>
+
+            <p>
+                Discover the Earth's landscapes, climate, people,
+                natural resources and the relationship between
+                human activities and the environment.
+            </p>
+
+            <a href="#learning-years" class="hero-button">
+                Explore Learning Years →
+            </a>
+        </div>
+    </section>
+
+    <main class="container">
+
+        <section class="intro">
+            <h2>Welcome to Geography</h2>
+
+            <p>
+                Geography helps us understand the world around us.
+                Through this subject, learners explore physical
+                features, weather and climate, population,
+                environmental conservation, maps and many other
+                important aspects of our planet.
+            </p>
+        </section>
+
+        <section id="learning-years">
+            <div class="section-heading">
+                <h2>Your Learning Journey</h2>
+                <p>Select your learning year to explore the lessons.</p>
+            </div>
+
+            <div class="year-grid">
+
+                <div class="year-card">
+                    <div class="year-icon">🌍</div>
+                    <h3>Year 1</h3>
+                    <p>
+                        Build your geographical foundation and
+                        explore the Earth, maps, weather and
+                        physical environments.
+                    </p>
+                    <a href="../years/geography-year1.html">
+                        Explore Year 1 →
+                    </a>
+                </div>
+
+                <div class="year-card">
+                    <div class="year-icon">🗺️</div>
+                    <h3>Year 2</h3>
+                    <p>
+                        Develop your understanding of geographical
+                        processes, human activities and
+                        environmental resources.
+                    </p>
+                    <a href="../years/geography-year2.html">
+                        Explore Year 2 →
+                    </a>
+                </div>
+
+                <div class="year-card">
+                    <div class="year-icon">🌱</div>
+                    <h3>Year 3</h3>
+                    <p>
+                        Explore advanced geographical ideas,
+                        sustainability and the changing
+                        relationship between people and places.
+                    </p>
+                    <a href="../years/geography-year3.html">
+                        Explore Year 3 →
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <section style="margin-top: 55px;">
+            <div class="section-heading">
+                <h2>What You Will Explore</h2>
+                <p>Discover some of the exciting areas of Geography.</p>
+            </div>
+
+            <div class="topics">
+
+                <div class="topic">
+                    <h3>🧭 Map Skills</h3>
+                    <p>Learn how to read, interpret and use maps.</p>
+                </div>
+
+                <div class="topic">
+                    <h3>🌦️ Weather & Climate</h3>
+                    <p>Understand weather patterns and climate.</p>
+                </div>
+
+                <div class="topic">
+                    <h3>⛰️ Physical Geography</h3>
+                    <p>Explore landforms and natural processes.</p>
+                </div>
+
+                <div class="topic">
+                    <h3>👥 Population</h3>
+                    <p>Study population patterns and settlements.</p>
+                </div>
+
+                <div class="topic">
+                    <h3>🌳 Environment</h3>
+                    <p>Discover conservation and sustainability.</p>
+                </div>
+
+                <div class="topic">
+                    <h3>🌍 Human Geography</h3>
+                    <p>Explore how people interact with places.</p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 HolidayHub. Learn Today, Explore Tomorrow.</p>
+    </footer>
+
+</body>
+</html>

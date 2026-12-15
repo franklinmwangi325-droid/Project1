@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History Year 1 | HolidayHub</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f8f4;
+            color: #26352c;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #145c3b;
+            color: white;
+            padding: 18px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #145c3b, #31865a);
+            color: white;
+            padding: 65px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            margin-bottom: 12px;
+        }
+
+        .hero p {
+            max-width: 720px;
+            margin: auto;
+            font-size: 17px;
+        }
+
+        .container {
+            width: 88%;
+            max-width: 1150px;
+            margin: 40px auto;
+        }
+
+        .section-heading {
+            text-align: center;
+            color: #145c3b;
+            font-size: 29px;
+            margin-bottom: 10px;
+        }
+
+        .intro {
+            text-align: center;
+            color: #66736a;
+            max-width: 750px;
+            margin: 0 auto 32px;
+        }
+
+        .module-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 23px;
+        }
+
+        .module-card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 17px rgba(0,0,0,0.07);
+            border-left: 5px solid #238653;
+            transition: 0.3s;
+        }
+
+        .module-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 23px rgba(0,0,0,0.12);
+        }
+
+        .module-number {
+            display: inline-block;
+            background: #e2f2e7;
+            color: #145c3b;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .module-card h3 {
+            color: #145c3b;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .module-card p {
+            color: #66736a;
+            margin-bottom: 17px;
+        }
+
+        .topics {
+            margin-bottom: 20px;
+            padding-left: 20px;
+            color: #435248;
+            font-size: 14px;
+        }
+
+        .topics li {
+            margin-bottom: 6px;
+        }
+
+        .module-card a {
+            display: inline-block;
+            background: #19804e;
+            color: white;
+            text-decoration: none;
+            padding: 10px 17px;
+            border-radius: 7px;
+            font-weight: bold;
+        }
+
+        .module-card a:hover {
+            background: #105c37;
+        }
+
+        .study-tip {
+            margin-top: 40px;
+            background: #e3f2e8;
+            padding: 28px;
+            border-radius: 14px;
+        }
+
+        .study-tip h2 {
+            color: #145c3b;
+            margin-bottom: 12px;
+        }
+
+        .study-tip ul {
+            padding-left: 22px;
+        }
+
+        .study-tip li {
+            margin: 8px 0;
+        }
+
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 35px;
+        }
+
+        .navigation a {
+            text-decoration: none;
+            background: #145c3b;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 7px;
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 50px;
+            background: #123f2c;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 28px;
+            }
+
+            .container {
+                width: 92%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>HolidayHub</h2>
+    <a href="../courses/history.html">← History Homepage</a>
+</header>
+
+<section class="hero">
+    <h1>📜 History and Citizenship</h1>
+    <h2>Year 1 – Grade 10</h2>
+    <p>
+        Explore the history of Kenya, Africa and the wider world.
+        Understand citizenship, historical change, leadership
+        and the events that have shaped our societies.
+    </p>
+</section>
+
+<main class="container">
+
+    <h2 class="section-heading">Your Learning Modules</h2>
+
+    <p class="intro">
+        Work through the six learning groups below.
+        Each module will contain notes, timelines, diagrams,
+        activities, revision questions and learning resources.
+    </p>
+
+    <div class="module-grid">
+
+        <div class="module-card">
+            <span class="module-number">MODULE 01</span>
+            <h3>Introduction and Kenyan Communities</h3>
+            <p>Discover how history is studied and how communities developed in Kenya.</p>
+            <ul class="topics">
+                <li>Introduction to History and Citizenship</li>
+                <li>Sources of historical information</li>
+                <li>Linguistic groups in Kenya</li>
+                <li>Culture and identity</li>
+            </ul>
+            <a href="../learning/history-year1-module1.html">Start Learning →</a>
+        </div>
+
+        <div class="module-card">
+            <span class="module-number">MODULE 02</span>
+            <h3>Colonial Rule in Kenya</h3>
+            <p>Understand the establishment of colonial rule and its effects on Kenyan communities.</p>
+            <ul class="topics">
+                <li>Establishment of colonial rule</li>
+                <li>Reasons for European colonisation</li>
+                <li>Colonial administration</li>
+                <li>Effects of colonial rule</li>
+            </ul>
+            <a href="../learning/history-year1-module2.html">Start Learning →</a>
+        </div>
+
+        <div class="module-card">
+            <span class="module-number">MODULE 03</span>
+            <h3>Constitution and Citizenship in Kenya</h3>
+            <p>Explore governance, political developments and the responsibilities of citizens.</p>
+            <ul class="topics">
+                <li>Constitution of Kenya (2010)</li>
+                <li>Public participation</li>
+                <li>Political developments since independence</li>
+                <li>Elections and national integration</li>
+            </ul>
+            <a href="../learning/history-year1-module3.html">Start Learning →</a>
+        </div>
+
+        <div class="module-card">
+            <span class="module-number">MODULE 04</span>
+            <h3>African History and Civilisations</h3>
+            <p>Discover human development and the achievements of African societies.</p>
+            <ul class="topics">
+                <li>Human developments in Africa</li>
+                <li>African civilisations up to the 19th century</li>
+                <li>Examples of African kingdoms and societies</li>
+                <li>African cultural heritage</li>
+            </ul>
+            <a href="../learning/history-year1-module4.html">Start Learning →</a>
+        </div>
+
+        <div class="module-card">
+            <span class="module-number">MODULE 05</span>
+            <h3>Africa and Global Historical Change</h3>
+            <p>Examine colonisation, nationalism and the influence of global wars on Africa.</p>
+            <ul class="topics">
+                <li>Colonisation of Africa</li>
+                <li>Modern nationalism in Africa</li>
+                <li>Effects of global wars on Africa</li>
+                <li>African independence movements</li>
+            </ul>
+            <a href="../learning/history-year1-module5.html">Start Learning →</a>
+        </div>
+
+        <div class="module-card">
+            <span class="module-number">MODULE 06</span>
+            <h3>World History and Contemporary Issues</h3>
+            <p>Understand global developments and issues affecting modern society.</p>
+            <ul class="topics">
+                <li>Great revolutions</li>
+                <li>International organisations and global governance</li>
+                <li>Modern slavery and servitude</li>
+                <li>Industrial and technological revolutions</li>
+                <li>Peace, equality and non-discrimination</li>
+            </ul>
+            <a href="../learning/history-year1-module6.html">Start Learning →</a>
+        </div>
+
+    </div>
+
+    <section class="study-tip">
+        <h2>📚 Tips for Studying History</h2>
+        <ul>
+            <li>Create timelines to remember important historical events.</li>
+            <li>Use maps to understand where events happened.</li>
+            <li>Compare different historical sources before drawing conclusions.</li>
+            <li>Write short summaries after completing each topic.</li>
+            <li>Practise revision questions to test your understanding.</li>
+        </ul>
+    </section>
+
+    <div class="navigation">
+        <a href="../courses/history.html">← History Homepage</a>
+        <a href="../years/history-year2.html">Next: Year 2 →</a>
+    </div>
+
+</main>
+
+<footer>
+    <p>© 2026 HolidayHub | Learn from the Past, Shape the Future</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biology Year 2 | HolidayHub</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f8f5;
+      color: #24352b;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #14532d;
+      color: white;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: bold;
+    }
+
+    header a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #14532d, #16a34a);
+      color: white;
+      padding: 65px 7%;
+      text-align: center;
+    }
+
+    .hero span {
+      background: rgba(255,255,255,.17);
+      padding: 7px 15px;
+      border-radius: 20px;
+      font-size: 13px;
+    }
+
+    .hero h1 {
+      font-size: clamp(30px, 5vw, 45px);
+      margin: 20px 0 10px;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: auto;
+      color: #e1f5e7;
+    }
+
+    .container {
+      width: 86%;
+      max-width: 1150px;
+      margin: 45px auto;
+    }
+
+    .section-heading {
+      margin-bottom: 25px;
+    }
+
+    .section-heading h2 {
+      color: #14532d;
+      font-size: 27px;
+    }
+
+    .section-heading p {
+      color: #64756a;
+      margin-top: 5px;
+    }
+
+    .modules {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 22px;
+    }
+
+    .module-card {
+      background: white;
+      padding: 25px;
+      border-radius: 16px;
+      border: 1px solid #e0ebe2;
+      box-shadow: 0 5px 18px rgba(0,0,0,.05);
+      transition: .25s;
+    }
+
+    .module-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 25px rgba(20,83,45,.12);
+    }
+
+    .module-number {
+      background: #dcfce7;
+      color: #166534;
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    .module-card h3 {
+      color: #14532d;
+      margin: 17px 0 10px;
+      font-size: 20px;
+    }
+
+    .module-card p {
+      color: #64756a;
+      font-size: 14px;
+      min-height: 65px;
+    }
+
+    .module-card a {
+      display: inline-block;
+      margin-top: 18px;
+      background: #15803d;
+      color: white;
+      text-decoration: none;
+      padding: 10px 17px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .module-card a:hover {
+      background: #166534;
+    }
+
+    .study-tip {
+      margin-top: 40px;
+      padding: 25px;
+      background: #e3f5e8;
+      border-left: 5px solid #16a34a;
+      border-radius: 12px;
+    }
+
+    .study-tip h3 {
+      color: #14532d;
+      margin-bottom: 8px;
+    }
+
+    footer {
+      background: #103d25;
+      color: #d9eee0;
+      text-align: center;
+      padding: 25px;
+      margin-top: 60px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 16px 5%;
+      }
+
+      .container {
+        width: 90%;
+      }
+
+      .hero {
+        padding: 50px 5%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">HolidayHub</div>
+    <a href="../courses/biology.html">← Back to Biology</a>
+  </header>
+
+  <section class="hero">
+    <span>BIOLOGY • YEAR 2</span>
+    <h1>Explore Biology Year 2</h1>
+    <p>
+      Continue your Biology journey through interactive lessons,
+      clear explanations, diagrams, video resources and practice questions.
+    </p>
+  </section>
+
+  <main class="container">
+
+    <div class="section-heading">
+      <h2>Your Learning Modules</h2>
+      <p>Select a module below to begin learning.</p>
+    </div>
+
+    <div class="modules">
+
+      <div class="module-card">
+        <span class="module-number">MODULE 01</span>
+        <h3>Ecology</h3>
+        <p>Explore ecosystems, habitats, populations, food chains and environmental relationships.</p>
+        <a href="../learning/biology-year2-module1.html">Start Learning →</a>
+      </div>
+
+      <div class="module-card">
+        <span class="module-number">MODULE 02</span>
+        <h3>Reproduction in Plants and Animals</h3>
+        <p>Learn about reproductive structures, processes, fertilisation and development.</p>
+        <a href="../learning/biology-year2-module2.html">Start Learning →</a>
+      </div>
+
+      <div class="module-card">
+        <span class="module-number">MODULE 03</span>
+        <h3>Growth and Development</h3>
+        <p>Understand growth, development, measurement and the factors that influence them.</p>
+        <a href="../learning/biology-year2-module3.html">Start Learning →</a>
+      </div>
+
+      <div class="module-card">
+        <span class="module-number">MODULE 04</span>
+        <h3>Genetics and Inheritance</h3>
+        <p>Discover variation, inheritance, genes, chromosomes and basic genetic principles.</p>
+        <a href="../learning/biology-year2-module4.html">Start Learning →</a>
+      </div>
+
+    </div>
+
+    <div class="study-tip">
+      <h3>🌱 Study Tip</h3>
+      <p>
+        Study one module at a time. Read the notes, watch the lesson videos,
+        study the diagrams and complete the practice questions before moving on.
+      </p>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>© 2026 HolidayHub | Learn Today, Lead Tomorrow.</p>
+  </footer>
+
+</body>
+</html>

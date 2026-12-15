@@ -1,0 +1,415 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Biology Year 1 | HolidayHub</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6fb;
+    color: #19334d;
+}
+
+/* NAVBAR */
+.navbar {
+    background: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 15px rgba(0,0,0,.05);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #079688;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #19334d;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(120deg, #102d4a, #087f78);
+    padding: 75px 10%;
+    color: white;
+}
+
+.hero-tag {
+    color: #91f0d5;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 43px;
+    margin: 20px 0;
+}
+
+.hero p {
+    max-width: 750px;
+    line-height: 1.8;
+    color: #e0eeee;
+}
+
+.breadcrumb {
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.breadcrumb a {
+    color: #a5f3df;
+    text-decoration: none;
+}
+
+/* INTRO */
+.intro {
+    text-align: center;
+    padding: 55px 8% 25px;
+}
+
+.intro h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.intro p {
+    color: #64748b;
+    line-height: 1.7;
+}
+
+/* MODULE GRID */
+.modules {
+    padding: 30px 8% 80px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.module-card {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 7px 25px rgba(0,0,0,.05);
+    transition: .3s;
+    border: 1px solid #edf1f5;
+}
+
+.module-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 30px rgba(0,0,0,.10);
+}
+
+.module-number {
+    color: #07877e;
+    font-weight: bold;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.module-card h3 {
+    font-size: 23px;
+    margin: 16px 0 12px;
+}
+
+.module-card p {
+    color: #64748b;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.module-card ul {
+    margin: 18px 0 25px;
+    padding-left: 20px;
+    color: #52677e;
+    line-height: 2;
+    font-size: 14px;
+}
+
+.module-btn {
+    display: inline-block;
+    background: #07877e;
+    color: white;
+    padding: 13px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.module-btn:hover {
+    background: #102d4a;
+}
+
+/* STUDY GUIDE */
+.study-guide {
+    background: white;
+    padding: 55px 8%;
+    text-align: center;
+}
+
+.study-guide h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.study-guide p {
+    color: #64748b;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+}
+
+/* FOOTER */
+footer {
+    background: #102d4a;
+    padding: 30px;
+    color: white;
+    text-align: center;
+}
+
+footer p {
+    color: #b0c5d3;
+    margin-top: 10px;
+}
+
+/* RESPONSIVE */
+@media(max-width:700px) {
+    .modules {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+
+    <div class="logo">
+        Holiday<span>Hub</span>
+    </div>
+
+    <div class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="../courses/sciences.html">Sciences</a>
+        <a href="../courses/biology.html">Biology</a>
+    </div>
+
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+
+    <div class="breadcrumb">
+        <a href="../index.html">Home</a> /
+        <a href="../courses/sciences.html">Sciences</a> /
+        <a href="../courses/biology.html">Biology</a> /
+        Year 1
+    </div>
+
+    <span class="hero-tag">
+        BIOLOGY • YEAR 1
+    </span>
+
+    <h1>Explore the Science of Life</h1>
+
+    <p>
+        Welcome to your first year of Biology.
+        Discover living organisms, understand cell structures,
+        explore nutrition and learn how living things survive.
+        Build a strong scientific foundation through organized
+        lessons, videos and interactive practice.
+    </p>
+
+</header>
+
+<!-- INTRODUCTION -->
+<section class="intro">
+
+    <h2>Explore Year 1 Modules</h2>
+
+    <p>
+        Your Biology learning journey starts here.
+        Select a module to access detailed notes,
+        worked examples, video lessons and practice questions.
+    </p>
+
+</section>
+
+<!-- MODULES -->
+<section class="modules">
+
+    <!-- MODULE 1 -->
+    <div class="module-card">
+
+        <span class="module-number">MODULE 01</span>
+
+        <h3>Introduction to Biology & Classification</h3>
+
+        <p>
+            Discover the meaning of Biology, characteristics
+            of living organisms and how organisms are classified.
+        </p>
+
+        <ul>
+            <li>Introduction to Biology</li>
+            <li>Characteristics of Living Things</li>
+            <li>Classification of Living Organisms</li>
+            <li>Major Groups of Organisms</li>
+        </ul>
+
+        <a href="../learning/biology-year1-module1.html"
+           class="module-btn">
+            Start Learning →
+        </a>
+
+    </div>
+
+    <!-- MODULE 2 -->
+    <div class="module-card">
+
+        <span class="module-number">MODULE 02</span>
+
+        <h3>Cell Biology & Cell Physiology</h3>
+
+        <p>
+            Explore the basic unit of life, cell structures
+            and how substances move across cell membranes.
+        </p>
+
+        <ul>
+            <li>Cell Structure and Organization</li>
+            <li>Plant and Animal Cells</li>
+            <li>Functions of Cell Organelles</li>
+            <li>Diffusion, Osmosis and Active Transport</li>
+        </ul>
+
+        <a href="../learning/biology-year1-module2.html"
+           class="module-btn">
+            Start Learning →
+        </a>
+
+    </div>
+
+    <!-- MODULE 3 -->
+    <div class="module-card">
+
+        <span class="module-number">MODULE 03</span>
+
+        <h3>Nutrition in Plants and Animals</h3>
+
+        <p>
+            Understand how plants manufacture food and
+            how animals obtain and use nutrients.
+        </p>
+
+        <ul>
+            <li>Photosynthesis</li>
+            <li>Mineral Nutrition in Plants</li>
+            <li>Modes of Nutrition</li>
+            <li>Feeding and Digestion in Animals</li>
+        </ul>
+
+        <a href="../learning/biology-year1-module3.html"
+           class="module-btn">
+            Start Learning →
+        </a>
+
+    </div>
+
+    <!-- MODULE 4 -->
+    <div class="module-card">
+
+        <span class="module-number">MODULE 04</span>
+
+        <h3>Transport, Gaseous Exchange & Respiration</h3>
+
+        <p>
+            Learn how substances move within organisms,
+            how gases are exchanged and how energy is released.
+        </p>
+
+        <ul>
+            <li>Transport in Plants</li>
+            <li>Transport in Animals</li>
+            <li>Gaseous Exchange</li>
+            <li>Respiration</li>
+        </ul>
+
+        <a href="../learning/biology-year1-module4.html"
+           class="module-btn">
+            Start Learning →
+        </a>
+
+    </div>
+
+</section>
+
+<!-- STUDY GUIDE -->
+<section class="study-guide">
+
+    <h2>Your Biology Learning Journey</h2>
+
+    <p>
+        Take your time with each topic. Read the notes,
+        study diagrams, watch the video lessons and attempt
+        the practice questions. Complete your modules
+        to strengthen your understanding of Biology.
+    </p>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <h3>HolidayHub</h3>
+
+    <p>Biology | Year 1 Learning Resources</p>
+
+    <p>Learn Today. Discover Tomorrow.</p>
+
+</footer>
+
+</body>
+</html>

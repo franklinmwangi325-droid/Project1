@@ -1,0 +1,859 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ecology | Biology Year 2 - HolidayHub</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f8f5;
+  color: #26372c;
+  line-height: 1.7;
+}
+
+.navbar {
+  background: #14532d;
+  color: white;
+  padding: 16px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.hero {
+  background: linear-gradient(135deg, #14532d, #16a34a);
+  color: white;
+  padding: 65px 7%;
+}
+
+.hero span {
+  background: rgba(255,255,255,.17);
+  padding: 7px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 5vw, 48px);
+  margin: 20px 0 12px;
+}
+
+.hero p {
+  max-width: 700px;
+  color: #e1f5e7;
+}
+
+.hero-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 25px;
+  font-size: 14px;
+}
+
+.layout {
+  width: 88%;
+  max-width: 1250px;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.sidebar {
+  background: white;
+  padding: 23px;
+  border-radius: 15px;
+  box-shadow: 0 5px 18px rgba(0,0,0,.05);
+  position: sticky;
+  top: 85px;
+}
+
+.sidebar h3 {
+  color: #14532d;
+  margin-bottom: 15px;
+}
+
+.sidebar a {
+  display: block;
+  text-decoration: none;
+  color: #52645a;
+  padding: 9px 10px;
+  border-radius: 7px;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.sidebar a:hover {
+  background: #dcfce7;
+  color: #14532d;
+}
+
+.lesson {
+  background: white;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 5px 18px rgba(0,0,0,.04);
+  margin-bottom: 25px;
+  scroll-margin-top: 90px;
+}
+
+.lesson h2 {
+  color: #14532d;
+  margin-bottom: 17px;
+  font-size: 25px;
+}
+
+.lesson h3 {
+  color: #166534;
+  margin: 22px 0 10px;
+}
+
+.lesson p {
+  margin-bottom: 13px;
+}
+
+.lesson ul, .lesson ol {
+  padding-left: 25px;
+  margin: 10px 0 18px;
+}
+
+.lesson li {
+  margin-bottom: 7px;
+}
+
+.highlight {
+  background: #e8f7ed;
+  border-left: 5px solid #16a34a;
+  padding: 17px;
+  border-radius: 8px;
+  margin: 18px 0;
+}
+
+.note {
+  background: #fff8e6;
+  border-left: 5px solid #eab308;
+  padding: 17px;
+  border-radius: 8px;
+  margin: 18px 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid #dce8df;
+  text-align: left;
+}
+
+th {
+  background: #dcfce7;
+  color: #14532d;
+}
+
+.diagram {
+  background: #f2faf4;
+  border: 1px solid #d9ebdd;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 22px 0;
+  text-align: center;
+}
+
+.diagram svg {
+  width: 100%;
+  max-width: 650px;
+  height: auto;
+}
+
+.diagram p {
+  font-size: 13px;
+  color: #64756a;
+  margin-top: 10px;
+}
+
+.video-card {
+  background: #f1f8f2;
+  padding: 18px;
+  border-radius: 12px;
+  margin: 14px 0;
+  border: 1px solid #dcecdf;
+}
+
+.video-card a {
+  display: inline-block;
+  color: #15803d;
+  font-weight: bold;
+  margin-top: 8px;
+  text-decoration: none;
+}
+
+.question {
+  background: #f5f9f5;
+  border: 1px solid #e0eae2;
+  padding: 17px;
+  border-radius: 10px;
+  margin: 15px 0;
+}
+
+.question summary {
+  cursor: pointer;
+  font-weight: bold;
+  color: #14532d;
+}
+
+.question p {
+  margin-top: 12px;
+}
+
+.checklist label {
+  display: block;
+  padding: 7px 0;
+}
+
+.navigation-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 30px 0;
+}
+
+.navigation-buttons a {
+  background: #15803d;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer {
+  background: #103d25;
+  color: #d9eee0;
+  padding: 25px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+@media(max-width: 850px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    position: static;
+  }
+
+  .lesson {
+    padding: 23px;
+  }
+}
+
+@media(max-width: 500px) {
+  .hero {
+    padding: 45px 6%;
+  }
+
+  .layout {
+    width: 94%;
+  }
+
+  .lesson {
+    padding: 18px;
+  }
+
+  table {
+    font-size: 13px;
+  }
+
+  th, td {
+    padding: 8px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+  <div class="logo">HolidayHub</div>
+  <a href="../years/biology-year2.html">← Back to Year 2</a>
+</nav>
+
+<header class="hero">
+  <span>BIOLOGY • YEAR 2 • MODULE 01</span>
+  <h1>Ecology</h1>
+  <p>
+    Discover how living organisms interact with one another and with
+    their surroundings. Explore ecosystems, populations, food chains,
+    energy flow and environmental conservation.
+  </p>
+
+  <div class="hero-info">
+    <span>📖 Detailed Notes</span>
+    <span>🎥 Video Lessons</span>
+    <span>🌱 Diagrams</span>
+    <span>✍️ Practice Questions</span>
+  </div>
+</header>
+
+<div class="layout">
+
+<aside class="sidebar">
+  <h3>Module Contents</h3>
+  <a href="#objectives">Learning Objectives</a>
+  <a href="#introduction">1. Introduction to Ecology</a>
+  <a href="#terms">2. Ecological Terms</a>
+  <a href="#ecosystem">3. Ecosystems</a>
+  <a href="#habitats">4. Habitats and Niches</a>
+  <a href="#feeding">5. Feeding Relationships</a>
+  <a href="#energy">6. Energy Flow</a>
+  <a href="#cycles">7. Nutrient Cycles</a>
+  <a href="#population">8. Population Ecology</a>
+  <a href="#conservation">9. Conservation</a>
+  <a href="#videos">Video Lessons</a>
+  <a href="#practice">Practice Questions</a>
+  <a href="#revision">Revision Checklist</a>
+</aside>
+
+<main>
+
+<section class="lesson" id="objectives">
+<h2>🎯 Learning Objectives</h2>
+<p>By the end of this module, you should be able to:</p>
+<ul>
+  <li>Define ecology and explain its importance.</li>
+  <li>Describe the levels of ecological organisation.</li>
+  <li>Explain the relationship between organisms and their environment.</li>
+  <li>Identify biotic and abiotic factors in an ecosystem.</li>
+  <li>Construct and interpret food chains and food webs.</li>
+  <li>Explain energy flow and ecological pyramids.</li>
+  <li>Describe the importance of nutrient cycling.</li>
+  <li>Explain population changes and environmental conservation.</li>
+</ul>
+</section>
+
+<section class="lesson" id="introduction">
+<h2>1. Introduction to Ecology</h2>
+
+<p>
+Ecology is the scientific study of how organisms interact with one
+another and with their physical environment.
+</p>
+
+<p>
+It helps us understand why certain organisms live in particular
+places, how they depend on one another and how environmental changes
+affect their survival.
+</p>
+
+<h3>Importance of Studying Ecology</h3>
+<ul>
+  <li>Helps us understand relationships among living organisms.</li>
+  <li>Supports wildlife and environmental conservation.</li>
+  <li>Helps explain the effects of pollution and climate change.</li>
+  <li>Improves sustainable farming and natural resource management.</li>
+  <li>Helps maintain the balance of natural ecosystems.</li>
+</ul>
+
+<div class="highlight">
+<strong>Example:</strong> In a Kenyan savanna, grasses provide food
+for zebras, while zebras may provide food for lions. Each organism
+forms part of an interconnected ecosystem.
+</div>
+</section>
+
+<section class="lesson" id="terms">
+<h2>2. Important Ecological Terms</h2>
+
+<table>
+<tr><th>Term</th><th>Meaning</th></tr>
+<tr><td>Organism</td><td>An individual living thing.</td></tr>
+<tr><td>Species</td><td>A group of organisms that can naturally reproduce with one another and produce fertile offspring.</td></tr>
+<tr><td>Population</td><td>Members of the same species living in a particular area at a given time.</td></tr>
+<tr><td>Community</td><td>All populations of different species living and interacting in an area.</td></tr>
+<tr><td>Ecosystem</td><td>A community of organisms interacting with their non-living environment.</td></tr>
+<tr><td>Biosphere</td><td>All parts of Earth where life exists.</td></tr>
+</table>
+
+<h3>Levels of Ecological Organisation</h3>
+
+<div class="diagram">
+<svg viewBox="0 0 600 390" role="img" aria-label="Levels of ecological organisation from organism to biosphere">
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L6,3 z" fill="#166534"/>
+    </marker>
+  </defs>
+  <g font-size="17" text-anchor="middle" font-weight="bold">
+    <rect x="180" y="15" width="240" height="45" rx="9" fill="#bbf7d0"/>
+    <text x="300" y="44" fill="#14532d">Organism</text>
+
+    <path d="M300 60 V83" stroke="#166534" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="180" y="88" width="240" height="45" rx="9" fill="#a7f3d0"/>
+    <text x="300" y="117" fill="#14532d">Population</text>
+
+    <path d="M300 133 V156" stroke="#166534" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="180" y="161" width="240" height="45" rx="9" fill="#86efac"/>
+    <text x="300" y="190" fill="#14532d">Community</text>
+
+    <path d="M300 206 V229" stroke="#166534" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="180" y="234" width="240" height="45" rx="9" fill="#4ade80"/>
+    <text x="300" y="263" fill="#14532d">Ecosystem</text>
+
+    <path d="M300 279 V302" stroke="#166534" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="180" y="307" width="240" height="45" rx="9" fill="#22c55e"/>
+    <text x="300" y="336" fill="white">Biosphere</text>
+  </g>
+</svg>
+<p>Ecological organisation becomes broader as we move down the diagram.</p>
+</div>
+
+</section>
+
+<section class="lesson" id="ecosystem">
+<h2>3. Ecosystems</h2>
+
+<p>
+An ecosystem consists of living organisms and the non-living
+environment with which they interact.
+</p>
+
+<h3>Components of an Ecosystem</h3>
+
+<p><strong>A. Biotic factors</strong> are the living components.</p>
+<ul>
+  <li>Plants</li>
+  <li>Animals</li>
+  <li>Fungi</li>
+  <li>Bacteria and other microorganisms</li>
+</ul>
+
+<p><strong>B. Abiotic factors</strong> are the non-living physical and chemical components.</p>
+<ul>
+  <li>Light intensity</li>
+  <li>Temperature</li>
+  <li>Water availability</li>
+  <li>Soil type and mineral nutrients</li>
+  <li>Air and humidity</li>
+  <li>pH and salinity</li>
+</ul>
+
+<h3>How Abiotic Factors Affect Organisms</h3>
+
+<table>
+<tr><th>Factor</th><th>Effect on organisms</th></tr>
+<tr><td>Light</td><td>Influences photosynthesis and plant growth.</td></tr>
+<tr><td>Temperature</td><td>Affects enzyme activity and organism survival.</td></tr>
+<tr><td>Water</td><td>Essential for metabolic activities and survival.</td></tr>
+<tr><td>Soil nutrients</td><td>Influence plant growth and distribution.</td></tr>
+<tr><td>pH</td><td>Affects nutrient availability and survival of organisms.</td></tr>
+</table>
+
+<div class="highlight">
+<strong>Think about it:</strong> Why do cactus plants survive in dry
+areas while many aquatic plants cannot? Consider water availability
+and adaptations.
+</div>
+</section>
+
+<section class="lesson" id="habitats">
+<h2>4. Habitats and Ecological Niches</h2>
+
+<h3>Habitat</h3>
+<p>
+A habitat is the natural place where an organism lives. It provides
+the conditions and resources needed for survival.
+</p>
+
+<p>Examples include:</p>
+<ul>
+  <li>Forest – habitat for monkeys, birds and insects.</li>
+  <li>Pond – habitat for fish, frogs and aquatic plants.</li>
+  <li>Grassland – habitat for zebras, antelopes and grasses.</li>
+  <li>Desert – habitat for organisms adapted to dry conditions.</li>
+</ul>
+
+<h3>Ecological Niche</h3>
+<p>
+An ecological niche refers to the role of an organism in its
+ecosystem, including how it uses resources and interacts with
+other organisms.
+</p>
+
+<div class="note">
+<strong>Remember the difference:</strong> A habitat is where an
+organism lives, while its niche describes its ecological role.
+</div>
+</section>
+
+<section class="lesson" id="feeding">
+<h2>5. Feeding Relationships</h2>
+
+<p>
+Organisms depend on one another for food. These feeding relationships
+help transfer energy through ecosystems.
+</p>
+
+<h3>Types of Organisms Based on Feeding</h3>
+<ul>
+  <li><strong>Producers:</strong> Organisms that manufacture their own food, mainly through photosynthesis.</li>
+  <li><strong>Consumers:</strong> Organisms that obtain food by feeding on other organisms.</li>
+  <li><strong>Decomposers:</strong> Organisms such as fungi and bacteria that break down dead organic matter.</li>
+</ul>
+
+<h3>Food Chain</h3>
+<p>
+A food chain is a sequence showing how energy passes from one
+organism to another through feeding.
+</p>
+
+<div class="diagram">
+<svg viewBox="0 0 650 170" role="img" aria-label="Food chain from grass to grasshopper to frog to snake to eagle">
+  <defs>
+    <marker id="foodArrow" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L6,3 z" fill="#166534"/>
+    </marker>
+  </defs>
+  <g text-anchor="middle" font-size="15" font-weight="bold">
+    <rect x="5" y="40" width="105" height="65" rx="9" fill="#dcfce7"/>
+    <text x="57" y="78" fill="#14532d">Grass</text>
+
+    <path d="M110 72 H138" stroke="#166534" stroke-width="2" marker-end="url(#foodArrow)"/>
+
+    <rect x="145" y="40" width="105" height="65" rx="9" fill="#d1fae5"/>
+    <text x="197" y="78" fill="#14532d">Insect</text>
+
+    <path d="M250 72 H278" stroke="#166534" stroke-width="2" marker-end="url(#foodArrow)"/>
+
+    <rect x="285" y="40" width="95" height="65" rx="9" fill="#bbf7d0"/>
+    <text x="332" y="78" fill="#14532d">Frog</text>
+
+    <path d="M380 72 H408" stroke="#166534" stroke-width="2" marker-end="url(#foodArrow)"/>
+
+    <rect x="415" y="40" width="95" height="65" rx="9" fill="#86efac"/>
+    <text x="462" y="78" fill="#14532d">Snake</text>
+
+    <path d="M510 72 H538" stroke="#166534" stroke-width="2" marker-end="url(#foodArrow)"/>
+
+    <rect x="545" y="40" width="100" height="65" rx="9" fill="#4ade80"/>
+    <text x="595" y="78" fill="#14532d">Eagle</text>
+  </g>
+  <text x="325" y="140" text-anchor="middle" font-size="12" fill="#64756a">Arrows show the direction of energy transfer.</text>
+</svg>
+</div>
+
+<h3>Food Web</h3>
+<p>
+A food web is a network of interconnected food chains in an ecosystem.
+It shows that an organism may feed on several different organisms
+and may also have several predators.
+</p>
+
+<h3>Predation and Competition</h3>
+<ul>
+  <li><strong>Predation:</strong> An interaction where one organism (the predator) captures and feeds on another (the prey).</li>
+  <li><strong>Competition:</strong> Occurs when organisms require the same limited resources, such as food, water, light or space.</li>
+</ul>
+</section>
+
+<section class="lesson" id="energy">
+<h2>6. Energy Flow in Ecosystems</h2>
+
+<p>
+Most ecosystems receive their energy from the Sun. Green plants
+capture light energy during photosynthesis and convert it into
+chemical energy stored in food.
+</p>
+
+<p>
+Energy is transferred from producers to consumers through feeding.
+At each transfer, some energy is dissipated to the surroundings,
+mainly as heat.
+</p>
+
+<h3>Trophic Levels</h3>
+<ol>
+  <li>First trophic level – Producers.</li>
+  <li>Second trophic level – Primary consumers.</li>
+  <li>Third trophic level – Secondary consumers.</li>
+  <li>Fourth trophic level – Tertiary consumers.</li>
+</ol>
+
+<h3>Ecological Pyramids</h3>
+<p>
+Ecological pyramids represent feeding levels in an ecosystem.
+They may show numbers of organisms, biomass or energy.
+</p>
+
+<div class="diagram">
+<svg viewBox="0 0 500 300" role="img" aria-label="Pyramid of trophic levels showing producers at the base and tertiary consumers at the top">
+  <polygon points="250,15 310,85 190,85" fill="#bbf7d0" stroke="#166534"/>
+  <polygon points="190,90 310,90 355,155 145,155" fill="#86efac" stroke="#166534"/>
+  <polygon points="145,160 355,160 405,225 95,225" fill="#4ade80" stroke="#166534"/>
+  <polygon points="95,230 405,230 455,290 45,290" fill="#22c55e" stroke="#166534"/>
+  <g fill="#14532d" text-anchor="middle" font-size="13" font-weight="bold">
+    <text x="250" y="57">Tertiary</text>
+    <text x="250" y="128">Secondary</text>
+    <text x="250" y="199">Primary</text>
+    <text x="250" y="266" fill="white">Producers</text>
+  </g>
+</svg>
+<p>Simplified pyramid of trophic levels.</p>
+</div>
+
+<div class="highlight">
+<strong>Key idea:</strong> Energy flows through an ecosystem and is
+not recycled in the same way that nutrients are.
+</div>
+</section>
+
+<section class="lesson" id="cycles">
+<h2>7. Nutrient Cycles</h2>
+
+<p>
+Nutrients are recycled between organisms and the environment.
+This allows essential elements to remain available for life.
+</p>
+
+<h3>The Carbon Cycle</h3>
+<ul>
+  <li>Plants absorb carbon dioxide during photosynthesis.</li>
+  <li>Carbon enters animals when they feed on plants or other animals.</li>
+  <li>Respiration releases carbon dioxide into the atmosphere.</li>
+  <li>Decomposition returns carbon from dead organisms to the environment.</li>
+  <li>Combustion of fuels and biomass also releases carbon dioxide.</li>
+</ul>
+
+<h3>The Nitrogen Cycle</h3>
+<p>
+Nitrogen is needed to make proteins and nucleic acids. Although the
+atmosphere contains much nitrogen gas, most organisms cannot use
+nitrogen gas directly.
+</p>
+
+<p>Important processes include:</p>
+<ul>
+  <li><strong>Nitrogen fixation:</strong> Converts atmospheric nitrogen into usable nitrogen compounds.</li>
+  <li><strong>Nitrification:</strong> Converts ammonium compounds into nitrites and then nitrates.</li>
+  <li><strong>Assimilation:</strong> Plants absorb nitrates and use nitrogen to build organic compounds.</li>
+  <li><strong>Ammonification:</strong> Decomposers release ammonium compounds from organic matter.</li>
+  <li><strong>Denitrification:</strong> Certain bacteria convert nitrates into nitrogen gas.</li>
+</ul>
+
+<div class="note">
+Nitrogen-fixing bacteria such as Rhizobium live in root nodules of
+many leguminous plants. They help convert atmospheric nitrogen into
+forms that contribute to plant nutrition.
+</div>
+</section>
+
+<section class="lesson" id="population">
+<h2>8. Population Ecology</h2>
+
+<p>
+A population is a group of organisms of the same species living in
+a particular area at a given time.
+</p>
+
+<h3>Factors Affecting Population Size</h3>
+<ul>
+  <li>Birth rate – increases population size.</li>
+  <li>Death rate – decreases population size.</li>
+  <li>Immigration – movement of organisms into an area.</li>
+  <li>Emigration – movement of organisms out of an area.</li>
+  <li>Availability of food, water and shelter.</li>
+  <li>Predation, disease and competition.</li>
+</ul>
+
+<h3>Population Growth</h3>
+<p>
+When resources are abundant, a population may grow rapidly.
+As resources become limited, growth may slow down.
+</p>
+
+<h3>Carrying Capacity</h3>
+<p>
+Carrying capacity is the maximum population size that an environment
+can support over time under particular conditions.
+</p>
+
+<div class="highlight">
+<strong>Example:</strong> If a grassland has limited grazing plants,
+the number of herbivores it can support will also be limited.
+</div>
+</section>
+
+<section class="lesson" id="conservation">
+<h2>9. Environmental Conservation</h2>
+
+<p>
+Environmental conservation involves protecting natural resources,
+habitats and biodiversity so that ecosystems can continue functioning.
+</p>
+
+<h3>Threats to the Environment</h3>
+<ul>
+  <li>Deforestation and habitat destruction.</li>
+  <li>Pollution of water, air and soil.</li>
+  <li>Overexploitation of natural resources.</li>
+  <li>Climate change.</li>
+  <li>Introduction of invasive species.</li>
+</ul>
+
+<h3>Conservation Methods</h3>
+<ul>
+  <li>Afforestation and reforestation.</li>
+  <li>Establishment of national parks and wildlife reserves.</li>
+  <li>Sustainable farming and fishing.</li>
+  <li>Proper waste management and recycling.</li>
+  <li>Environmental education and community participation.</li>
+</ul>
+
+<div class="note">
+<strong>Kenyan example:</strong> Protected areas such as national parks
+and reserves help conserve wildlife and their habitats.
+</div>
+</section>
+
+<section class="lesson" id="videos">
+<h2>🎥 Video Lessons</h2>
+<p>Use these video searches to find lessons that reinforce the topics.</p>
+
+<div class="video-card">
+<strong>1. Introduction to Ecology</strong>
+<p>Understand ecosystems, communities and populations.</p>
+<a href="https://www.youtube.com/results?search_query=ecology+introduction+biology+lesson" target="_blank" rel="noopener">Watch lessons →</a>
+</div>
+
+<div class="video-card">
+<strong>2. Food Chains and Food Webs</strong>
+<p>Learn how organisms depend on one another for food.</p>
+<a href="https://www.youtube.com/results?search_query=food+chains+and+food+webs+biology" target="_blank" rel="noopener">Watch lessons →</a>
+</div>
+
+<div class="video-card">
+<strong>3. Energy Flow and Ecological Pyramids</strong>
+<p>Explore trophic levels and energy transfer.</p>
+<a href="https://www.youtube.com/results?search_query=energy+flow+ecological+pyramids+biology" target="_blank" rel="noopener">Watch lessons →</a>
+</div>
+
+<div class="video-card">
+<strong>4. Carbon and Nitrogen Cycles</strong>
+<p>Understand how important nutrients move through ecosystems.</p>
+<a href="https://www.youtube.com/results?search_query=carbon+cycle+nitrogen+cycle+biology" target="_blank" rel="noopener">Watch lessons →</a>
+</div>
+</section>
+
+<section class="lesson" id="practice">
+<h2>✍️ Practice Questions</h2>
+<p>Attempt each question before opening its answer.</p>
+
+<details class="question">
+<summary>1. Define ecology.</summary>
+<p>Ecology is the study of interactions among organisms and between organisms and their environment.</p>
+</details>
+
+<details class="question">
+<summary>2. Differentiate between biotic and abiotic factors.</summary>
+<p>Biotic factors are living components of an ecosystem, while abiotic factors are its non-living physical and chemical components.</p>
+</details>
+
+<details class="question">
+<summary>3. Distinguish between a habitat and an ecological niche.</summary>
+<p>A habitat is the place where an organism lives. A niche is the organism's role and way of using resources in its ecosystem.</p>
+</details>
+
+<details class="question">
+<summary>4. What is the difference between a food chain and a food web?</summary>
+<p>A food chain shows a single feeding pathway, while a food web shows interconnected feeding pathways.</p>
+</details>
+
+<details class="question">
+<summary>5. Explain why energy decreases at successive trophic levels.</summary>
+<p>Organisms use much of the energy they obtain for life processes. Some energy is dissipated as heat, and not all biomass is eaten or digested.</p>
+</details>
+
+<details class="question">
+<summary>6. State three factors that affect population size.</summary>
+<p>Birth rate, death rate, immigration, emigration, food availability, disease and predation are examples.</p>
+</details>
+
+<details class="question">
+<summary>7. Explain the importance of decomposers.</summary>
+<p>They break down dead organic matter and release nutrients back into the environment for reuse.</p>
+</details>
+
+<details class="question">
+<summary>8. Give three methods of conserving the environment.</summary>
+<p>Afforestation, establishing protected areas, recycling, sustainable farming and proper waste management are examples.</p>
+</details>
+
+</section>
+
+<section class="lesson" id="revision">
+<h2>✅ Revision Checklist</h2>
+<p>Tick each topic after you have understood it.</p>
+
+<div class="checklist">
+<label><input type="checkbox"> I can define ecology.</label>
+<label><input type="checkbox"> I understand ecological organisation.</label>
+<label><input type="checkbox"> I can identify biotic and abiotic factors.</label>
+<label><input type="checkbox"> I understand habitats and niches.</label>
+<label><input type="checkbox"> I can interpret food chains and food webs.</label>
+<label><input type="checkbox"> I understand energy flow.</label>
+<label><input type="checkbox"> I can explain the carbon and nitrogen cycles.</label>
+<label><input type="checkbox"> I understand population growth.</label>
+<label><input type="checkbox"> I can describe conservation methods.</label>
+</div>
+</section>
+
+<div class="navigation-buttons">
+<a href="../years/biology-year2.html">← Year 2 Modules</a>
+<a href="biology-year2-module2.html">Next: Module 2 →</a>
+</div>
+
+</main>
+</div>
+
+<footer>
+<p>© 2026 HolidayHub | Learn Today, Lead Tomorrow.</p>
+<p>Biology Year 2 • Module 1: Ecology</p>
+</footer>
+
+</body>
+</html>

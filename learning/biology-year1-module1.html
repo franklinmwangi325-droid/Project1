@@ -1,0 +1,1128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Biology Module 1 | HolidayHub</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f7f5;
+    color: #203b32;
+    line-height: 1.7;
+}
+
+/* NAVIGATION */
+.navbar {
+    background: #fff;
+    padding: 17px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(0,0,0,.06);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #143e30;
+}
+
+.logo span {
+    color: #13a477;
+}
+
+.nav-links {
+    display: flex;
+    gap: 23px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #345548;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #13a477;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(120deg,#103e30,#087c62);
+    color: white;
+    padding: 65px 9%;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 800px;
+    position: relative;
+    z-index: 2;
+}
+
+.tag {
+    color: #a1f2d3;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 43px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero p {
+    color: #e0f3eb;
+    max-width: 700px;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 25px;
+    background: white;
+    color: #087c62;
+    padding: 13px 23px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero-decoration {
+    position: absolute;
+    right: 8%;
+    top: 0;
+    font-size: 180px;
+    color: rgba(255,255,255,.08);
+}
+
+/* OVERVIEW */
+.overview {
+    padding: 25px 8%;
+}
+
+.overview-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 18px;
+}
+
+.overview-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,.04);
+}
+
+.overview-card small {
+    color: #71857c;
+    font-weight: bold;
+}
+
+.overview-card h3 {
+    color: #078465;
+    font-size: 22px;
+    margin-top: 5px;
+}
+
+/* MAIN LAYOUT */
+.learning-area {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 25px;
+    padding: 20px 8% 65px;
+    align-items: start;
+}
+
+.sidebar {
+    background: white;
+    border-radius: 13px;
+    padding: 22px 17px;
+    position: sticky;
+    top: 90px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.05);
+}
+
+.sidebar h3 {
+    margin-bottom: 15px;
+    color: #143e30;
+}
+
+.sidebar a {
+    display: block;
+    text-decoration: none;
+    padding: 11px 10px;
+    color: #61756b;
+    border-bottom: 1px solid #edf2ef;
+    font-size: 13px;
+    transition: .2s;
+}
+
+.sidebar a:hover {
+    background: #eaf7f0;
+    color: #078465;
+    border-radius: 7px;
+}
+
+.content {
+    min-width: 0;
+}
+
+/* LESSON CARDS */
+.lesson {
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.04);
+    scroll-margin-top: 90px;
+}
+
+.lesson h2 {
+    font-size: 24px;
+    color: #143e30;
+    border-bottom: 2px solid #eaf2ed;
+    padding-bottom: 14px;
+    margin-bottom: 20px;
+}
+
+.lesson h3 {
+    color: #078465;
+    margin: 22px 0 12px;
+}
+
+.lesson p {
+    color: #536b60;
+    margin-bottom: 13px;
+}
+
+.lesson ul, .lesson ol {
+    padding-left: 25px;
+    color: #536b60;
+    line-height: 2;
+}
+
+/* HIGHLIGHT BOX */
+.highlight {
+    background: #eaf7f0;
+    border-left: 5px solid #0a9870;
+    padding: 19px;
+    border-radius: 8px;
+    margin: 18px 0;
+}
+
+.highlight strong {
+    color: #087c62;
+}
+
+/* EXAMPLES */
+.example {
+    background: #edf5ff;
+    border-left: 5px solid #2585bd;
+    padding: 22px;
+    border-radius: 9px;
+    margin: 20px 0;
+}
+
+.example h3 {
+    color: #1675a8;
+    margin-top: 0;
+}
+
+/* DIAGRAMS */
+.diagram {
+    background: #f6faf8;
+    border: 1px solid #e2eee7;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    margin: 20px 0;
+    overflow-x: auto;
+}
+
+.diagram img {
+    width: 100%;
+    max-width: 550px;
+    border-radius: 8px;
+    margin-top: 12px;
+}
+
+.diagram svg {
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+}
+
+/* TABLES */
+.table-wrap {
+    overflow-x: auto;
+    margin: 18px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 350px;
+}
+
+th {
+    background: #087c62;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #e4eee8;
+    color: #536b60;
+}
+
+tr:nth-child(even) {
+    background: #f4f8f5;
+}
+
+/* VIDEO */
+.video-btn {
+    display: inline-block;
+    background: #087c62;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 7px;
+    text-decoration: none;
+    margin: 7px 5px 10px 0;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.video-btn:hover {
+    background: #103e30;
+}
+
+/* PRACTICE */
+.practice {
+    background: #f0f8f3;
+    border-left: 5px solid #0a9870;
+    padding: 20px;
+    border-radius: 9px;
+    margin: 17px 0;
+}
+
+.practice strong {
+    color: #087c62;
+}
+
+details {
+    background: white;
+    padding: 13px;
+    margin-top: 12px;
+    border-radius: 7px;
+}
+
+summary {
+    color: #087c62;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    background: #103e30;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer p {
+    color: #b7d5c8;
+    margin-top: 8px;
+}
+
+/* RESPONSIVE */
+@media(max-width:850px) {
+    .learning-area {
+        grid-template-columns: 1fr;
+        padding: 20px 5%;
+    }
+
+    .sidebar {
+        position: static;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .overview {
+        padding: 20px 5%;
+    }
+}
+
+@media(max-width:550px) {
+    .overview-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .nav-links {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .lesson {
+        padding: 21px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+
+    <div class="logo">Holiday<span>Hub</span></div>
+
+    <div class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="../courses/sciences.html">Sciences</a>
+        <a href="../years/biology-year1.html">Biology Year 1</a>
+    </div>
+
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+
+    <div class="hero-content">
+
+        <span class="tag">BIOLOGY • YEAR 1 • MODULE 01</span>
+
+        <h1>Introduction to Biology & Classification</h1>
+
+        <p>
+            Discover the science of life. Learn about living
+            organisms, their characteristics, classification
+            and the fascinating diversity of life on Earth.
+        </p>
+
+        <a href="#objectives" class="hero-btn">
+            Start Learning →
+        </a>
+
+    </div>
+
+    <div class="hero-decoration">🧬</div>
+
+</header>
+
+<!-- OVERVIEW -->
+<section class="overview">
+
+    <div class="overview-grid">
+
+        <div class="overview-card">
+            <small>SUBJECT</small>
+            <h3>Biology</h3>
+        </div>
+
+        <div class="overview-card">
+            <small>MODULE</small>
+            <h3>01 / 04</h3>
+        </div>
+
+        <div class="overview-card">
+            <small>LEVEL</small>
+            <h3>Year 1</h3>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- MAIN LEARNING AREA -->
+<div class="learning-area">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <h3>Module Contents</h3>
+
+        <a href="#objectives">01. Learning Objectives</a>
+        <a href="#introduction">02. Introduction to Biology</a>
+        <a href="#characteristics">03. Characteristics of Life</a>
+        <a href="#classification">04. Classification</a>
+        <a href="#taxonomy">05. Taxonomy</a>
+        <a href="#naming">06. Scientific Naming</a>
+        <a href="#videos">07. Video Lessons</a>
+        <a href="#practice">08. Practice Questions</a>
+        <a href="#revision">09. Revision</a>
+
+    </aside>
+
+    <!-- LESSON CONTENT -->
+    <main class="content">
+
+        <!-- OBJECTIVES -->
+        <section class="lesson" id="objectives">
+
+            <h2>01. Learning Objectives</h2>
+
+            <p>
+                This module introduces Biology as a scientific
+                subject and explores how living organisms
+                are identified, grouped and named.
+            </p>
+
+            <h3>By the end of this module, you should be able to:</h3>
+
+            <ul>
+                <li>Define Biology and explain its importance.</li>
+                <li>Identify branches of Biology.</li>
+                <li>Explain characteristics of living organisms.</li>
+                <li>Describe the importance of classification.</li>
+                <li>Distinguish between major groups of organisms.</li>
+                <li>Explain the taxonomic hierarchy.</li>
+                <li>Apply binomial nomenclature correctly.</li>
+            </ul>
+
+        </section>
+
+        <!-- INTRODUCTION -->
+        <section class="lesson" id="introduction">
+
+            <h2>02. Introduction to Biology</h2>
+
+            <h3>What is Biology?</h3>
+
+            <p>
+                Biology is the scientific study of living
+                organisms and their interactions with
+                one another and their environment.
+            </p>
+
+            <div class="highlight">
+                <strong>Key Definition:</strong>
+                Biology is derived from two Greek words:
+                Bios, meaning life, and Logos, meaning study.
+            </div>
+
+            <h3>Branches of Biology</h3>
+
+            <p>
+                Biology is divided into different branches
+                that focus on particular aspects of life.
+            </p>
+
+            <div class="table-wrap">
+                <table>
+                    <tr>
+                        <th>Branch</th>
+                        <th>Area of Study</th>
+                    </tr>
+                    <tr>
+                        <td>Botany</td>
+                        <td>Study of plants.</td>
+                    </tr>
+                    <tr>
+                        <td>Zoology</td>
+                        <td>Study of animals.</td>
+                    </tr>
+                    <tr>
+                        <td>Ecology</td>
+                        <td>Relationships between organisms and their environment.</td>
+                    </tr>
+                    <tr>
+                        <td>Genetics</td>
+                        <td>Study of inheritance and variation.</td>
+                    </tr>
+                    <tr>
+                        <td>Microbiology</td>
+                        <td>Study of microorganisms.</td>
+                    </tr>
+                    <tr>
+                        <td>Anatomy</td>
+                        <td>Study of internal structures of organisms.</td>
+                    </tr>
+                    <tr>
+                        <td>Physiology</td>
+                        <td>Study of how body parts function.</td>
+                    </tr>
+                </table>
+            </div>
+
+            <h3>Importance of Studying Biology</h3>
+
+            <ul>
+                <li>Understanding the human body and health.</li>
+                <li>Improving agricultural production.</li>
+                <li>Conserving wildlife and the environment.</li>
+                <li>Understanding diseases and their prevention.</li>
+                <li>Developing biotechnology and medicine.</li>
+                <li>Understanding interactions among organisms.</li>
+            </ul>
+
+            <div class="example">
+                <h3>Worked Example</h3>
+                <p><strong>Question:</strong> What branch of Biology deals with plants?</p>
+                <p><strong>Answer:</strong> Botany.</p>
+                <p><strong>Explanation:</strong> Botany is the branch of Biology that studies plants, including their structure, growth and reproduction.</p>
+            </div>
+
+        </section>
+
+        <!-- CHARACTERISTICS -->
+        <section class="lesson" id="characteristics">
+
+            <h2>03. Characteristics of Living Organisms</h2>
+
+            <p>
+                Living organisms carry out processes that
+                enable them to survive, grow and reproduce.
+                These processes help distinguish living
+                things from non-living things.
+            </p>
+
+            <h3>Seven Characteristics of Living Things</h3>
+
+            <div class="table-wrap">
+                <table>
+                    <tr>
+                        <th>Characteristic</th>
+                        <th>Explanation</th>
+                        <th>Example</th>
+                    </tr>
+                    <tr>
+                        <td>Movement</td>
+                        <td>Ability to change position or move body parts.</td>
+                        <td>Animals walking.</td>
+                    </tr>
+                    <tr>
+                        <td>Respiration</td>
+                        <td>Release of energy from food substances.</td>
+                        <td>Cellular respiration.</td>
+                    </tr>
+                    <tr>
+                        <td>Sensitivity</td>
+                        <td>Ability to detect and respond to stimuli.</td>
+                        <td>Plant shoots responding to light.</td>
+                    </tr>
+                    <tr>
+                        <td>Growth</td>
+                        <td>Permanent increase in size and dry mass.</td>
+                        <td>A seed developing into a plant.</td>
+                    </tr>
+                    <tr>
+                        <td>Reproduction</td>
+                        <td>Production of new individuals.</td>
+                        <td>Birds laying eggs.</td>
+                    </tr>
+                    <tr>
+                        <td>Excretion</td>
+                        <td>Removal of metabolic waste products.</td>
+                        <td>Removal of carbon dioxide.</td>
+                    </tr>
+                    <tr>
+                        <td>Nutrition</td>
+                        <td>Obtaining or making food.</td>
+                        <td>Plants photosynthesizing.</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="highlight">
+                <strong>Remember: MRS GREN</strong>
+                <p>
+                    Movement, Respiration, Sensitivity,
+                    Growth, Reproduction, Excretion and Nutrition.
+                </p>
+                <p>
+                    This is a useful mnemonic for remembering
+                    the seven characteristics of living organisms.
+                </p>
+            </div>
+
+            <h3>Differences Between Living and Non-Living Things</h3>
+
+            <div class="table-wrap">
+                <table>
+                    <tr>
+                        <th>Living Things</th>
+                        <th>Non-Living Things</th>
+                    </tr>
+                    <tr>
+                        <td>Carry out respiration.</td>
+                        <td>Do not carry out biological respiration.</td>
+                    </tr>
+                    <tr>
+                        <td>Grow through biological processes.</td>
+                        <td>May increase in size through external processes.</td>
+                    </tr>
+                    <tr>
+                        <td>Reproduce.</td>
+                        <td>Do not reproduce biologically.</td>
+                    </tr>
+                    <tr>
+                        <td>Respond to stimuli.</td>
+                        <td>Do not show biological sensitivity.</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="example">
+                <h3>Worked Example</h3>
+                <p><strong>Question:</strong> Explain why a growing plant is considered a living organism.</p>
+                <p><strong>Answer:</strong> A plant is living because it carries out life processes such as nutrition, respiration, growth, excretion and reproduction.</p>
+            </div>
+
+        </section>
+
+        <!-- CLASSIFICATION -->
+        <section class="lesson" id="classification">
+
+            <h2>04. Classification of Living Organisms</h2>
+
+            <h3>Meaning of Classification</h3>
+
+            <p>
+                Classification is the process of grouping
+                organisms according to their similarities
+                and differences.
+            </p>
+
+            <h3>Importance of Classification</h3>
+
+            <ul>
+                <li>Makes the study of organisms easier.</li>
+                <li>Helps identify organisms.</li>
+                <li>Shows relationships between organisms.</li>
+                <li>Provides a standard system of naming organisms.</li>
+                <li>Helps scientists communicate accurately.</li>
+            </ul>
+
+            <h3>Major Groups of Organisms</h3>
+
+            <p>
+                A commonly taught classification system
+                divides organisms into five kingdoms.
+            </p>
+
+            <div class="table-wrap">
+                <table>
+                    <tr>
+                        <th>Kingdom</th>
+                        <th>General Features</th>
+                        <th>Examples</th>
+                    </tr>
+                    <tr>
+                        <td>Monera</td>
+                        <td>Prokaryotic organisms.</td>
+                        <td>Bacteria.</td>
+                    </tr>
+                    <tr>
+                        <td>Protoctista</td>
+                        <td>Mostly simple eukaryotic organisms.</td>
+                        <td>Amoeba, Euglena.</td>
+                    </tr>
+                    <tr>
+                        <td>Fungi</td>
+                        <td>Absorb nutrients from their surroundings.</td>
+                        <td>Mushrooms, yeast.</td>
+                    </tr>
+                    <tr>
+                        <td>Plantae</td>
+                        <td>Multicellular organisms, mostly photosynthetic.</td>
+                        <td>Mosses, flowering plants.</td>
+                    </tr>
+                    <tr>
+                        <td>Animalia</td>
+                        <td>Multicellular organisms that ingest food.</td>
+                        <td>Fish, birds, humans.</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="note">
+                <strong>Important:</strong>
+                The five-kingdom system is a traditional
+                classification model used in school Biology.
+                Modern biological classification also uses
+                the three-domain system.
+            </div>
+
+        </section>
+
+        <!-- TAXONOMY -->
+        <section class="lesson" id="taxonomy">
+
+            <h2>05. Taxonomy and Taxonomic Hierarchy</h2>
+
+            <h3>What is Taxonomy?</h3>
+
+            <p>
+                Taxonomy is the branch of Biology concerned
+                with identifying, naming and classifying organisms.
+            </p>
+
+            <h3>Taxonomic Hierarchy</h3>
+
+            <p>
+                Organisms are arranged into groups called
+                taxonomic categories, from broad groups
+                to more specific groups.
+            </p>
+
+            <div class="diagram">
+
+                <h3>Classification Hierarchy</h3>
+
+                <svg viewBox="0 0 380 410"
+                     xmlns="http://www.w3.org/2000/svg">
+
+                    <g font-size="15" text-anchor="middle"
+                       font-weight="bold">
+
+                        <rect x="95" y="10" width="190" height="42"
+                              rx="8" fill="#103e30"/>
+                        <text x="190" y="37" fill="white">Kingdom</text>
+
+                        <rect x="95" y="67" width="190" height="42"
+                              rx="8" fill="#14684e"/>
+                        <text x="190" y="94" fill="white">Phylum</text>
+
+                        <rect x="95" y="124" width="190" height="42"
+                              rx="8" fill="#19815f"/>
+                        <text x="190" y="151" fill="white">Class</text>
+
+                        <rect x="95" y="181" width="190" height="42"
+                              rx="8" fill="#229a72"/>
+                        <text x="190" y="208" fill="white">Order</text>
+
+                        <rect x="95" y="238" width="190" height="42"
+                              rx="8" fill="#39ac80"/>
+                        <text x="190" y="265" fill="white">Family</text>
+
+                        <rect x="95" y="295" width="190" height="42"
+                              rx="8" fill="#5cbd92"/>
+                        <text x="190" y="322" fill="#103e30">Genus</text>
+
+                        <rect x="95" y="352" width="190" height="42"
+                              rx="8" fill="#b2e6cb"/>
+                        <text x="190" y="379" fill="#103e30">Species</text>
+
+                    </g>
+
+                </svg>
+
+                <p>From the broadest to the most specific category.</p>
+
+            </div>
+
+            <h3>Example: Classification of Humans</h3>
+
+            <div class="table-wrap">
+                <table>
+                    <tr>
+                        <th>Category</th>
+                        <th>Human Classification</th>
+                    </tr>
+                    <tr>
+                        <td>Kingdom</td>
+                        <td>Animalia</td>
+                    </tr>
+                    <tr>
+                        <td>Phylum</td>
+                        <td>Chordata</td>
+                    </tr>
+                    <tr>
+                        <td>Class</td>
+                        <td>Mammalia</td>
+                    </tr>
+                    <tr>
+                        <td>Order</td>
+                        <td>Primates</td>
+                    </tr>
+                    <tr>
+                        <td>Family</td>
+                        <td>Hominidae</td>
+                    </tr>
+                    <tr>
+                        <td>Genus</td>
+                        <td>Homo</td>
+                    </tr>
+                    <tr>
+                        <td>Species</td>
+                        <td>Homo sapiens</td>
+                    </tr>
+                </table>
+            </div>
+
+        </section>
+
+        <!-- SCIENTIFIC NAMING -->
+        <section class="lesson" id="naming">
+
+            <h2>06. Scientific Naming (Binomial Nomenclature)</h2>
+
+            <h3>Meaning</h3>
+
+            <p>
+                Binomial nomenclature is a scientific
+                naming system in which each organism
+                is given two names: its genus name
+                and its specific epithet.
+            </p>
+
+            <div class="highlight">
+                <strong>Example:</strong>
+                <p><em>Homo sapiens</em> is the scientific name of humans.</p>
+            </div>
+
+            <h3>Rules of Scientific Naming</h3>
+
+            <ol>
+                <li>The genus name begins with a capital letter.</li>
+                <li>The specific epithet begins with a small letter.</li>
+                <li>Both names are written in italics when typed.</li>
+                <li>When handwritten, the two words are underlined separately.</li>
+                <li>The names are internationally standardized.</li>
+            </ol>
+
+            <h3>Examples</h3>
+
+            <div class="table-wrap">
+                <table>
+                    <tr>
+                        <th>Common Name</th>
+                        <th>Scientific Name</th>
+                    </tr>
+                    <tr>
+                        <td>Human</td>
+                        <td><em>Homo sapiens</em></td>
+                    </tr>
+                    <tr>
+                        <td>Domestic cat</td>
+                        <td><em>Felis catus</em></td>
+                    </tr>
+                    <tr>
+                        <td>Maize</td>
+                        <td><em>Zea mays</em></td>
+                    </tr>
+                    <tr>
+                        <td>Housefly</td>
+                        <td><em>Musca domestica</em></td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="example">
+                <h3>Worked Example</h3>
+                <p><strong>Question:</strong> Identify two errors in the scientific name written as HOMO Sapiens.</p>
+                <p><strong>Answer:</strong></p>
+                <ol>
+                    <li>The genus name should not be written entirely in capital letters.</li>
+                    <li>The specific epithet should begin with a lowercase letter.</li>
+                </ol>
+                <p><strong>Correct form:</strong> <em>Homo sapiens</em>.</p>
+            </div>
+
+        </section>
+
+        <!-- VIDEOS -->
+        <section class="lesson" id="videos">
+
+            <h2>07. Video Lessons</h2>
+
+            <p>
+                Watch additional lessons to strengthen
+                your understanding of Biology.
+            </p>
+
+            <h3>Introduction to Biology</h3>
+
+            <a class="video-btn"
+               href="https://www.youtube.com/results?search_query=KCSE+biology+introduction+to+biology"
+               target="_blank">
+                Watch Lessons →
+            </a>
+
+            <h3>Characteristics of Living Things</h3>
+
+            <a class="video-btn"
+               href="https://www.youtube.com/results?search_query=biology+characteristics+of+living+organisms+MRS+GREN"
+               target="_blank">
+                Watch Lessons →
+            </a>
+
+            <h3>Classification of Organisms</h3>
+
+            <a class="video-btn"
+               href="https://www.youtube.com/results?search_query=KCSE+biology+classification+of+living+organisms"
+               target="_blank">
+                Watch Lessons →
+            </a>
+
+            <h3>Binomial Nomenclature</h3>
+
+            <a class="video-btn"
+               href="https://www.youtube.com/results?search_query=biology+binomial+nomenclature+lesson"
+               target="_blank">
+                Watch Lessons →
+            </a>
+
+        </section>
+
+        <!-- PRACTICE -->
+        <section class="lesson" id="practice">
+
+            <h2>08. Practice Questions</h2>
+
+            <p>
+                Attempt each question before opening
+                the answer. Test your understanding.
+            </p>
+
+            <div class="practice">
+                <strong>Question 1</strong>
+                <p>Define Biology.</p>
+                <details>
+                    <summary>Reveal Answer</summary>
+                    <p>Biology is the scientific study of living organisms.</p>
+                </details>
+            </div>
+
+            <div class="practice">
+                <strong>Question 2</strong>
+                <p>Name two major branches of Biology.</p>
+                <details>
+                    <summary>Reveal Answer</summary>
+                    <p>Botany and Zoology.</p>
+                </details>
+            </div>
+
+            <div class="practice">
+                <strong>Question 3</strong>
+                <p>State the seven characteristics of living organisms.</p>
+                <details>
+                    <summary>Reveal Answer</summary>
+                    <p>Movement, respiration, sensitivity, growth, reproduction, excretion and nutrition.</p>
+                </details>
+            </div>
+
+            <div class="practice">
+                <strong>Question 4</strong>
+                <p>What is classification?</p>
+                <details>
+                    <summary>Reveal Answer</summary>
+                    <p>Classification is the grouping of organisms according to their similarities and differences.</p>
+                </details>
+            </div>
+
+            <div class="practice">
+                <strong>Question 5</strong>
+                <p>What is the most specific category in the traditional taxonomic hierarchy?</p>
+                <details>
+                    <summary>Reveal Answer</summary>
+                    <p>Species.</p>
+                </details>
+            </div>
+
+            <div class="practice">
+                <strong>Question 6</strong>
+                <p>State two rules of binomial nomenclature.</p>
+                <details>
+                    <summary>Reveal Answer</summary>
+                    <p>The genus begins with a capital letter, while the specific epithet begins with a lowercase letter. Both are italicized when typed.</p>
+                </details>
+            </div>
+
+            <div class="practice">
+                <strong>Question 7</strong>
+                <p>Name the kingdom to which mushrooms belong.</p>
+                <details>
+                    <summary>Reveal Answer</summary>
+                    <p>Kingdom Fungi.</p>
+                </details>
+            </div>
+
+        </section>
+
+        <!-- REVISION -->
+        <section class="lesson" id="revision">
+
+            <h2>09. Module Revision</h2>
+
+            <div class="highlight">
+                <strong>Congratulations on completing Module 1!</strong>
+                <p>
+                    You have explored the foundations of Biology,
+                    characteristics of living organisms,
+                    classification and scientific naming.
+                </p>
+            </div>
+
+            <h3>Revision Checklist</h3>
+
+            <ul>
+                <li>Can you define Biology?</li>
+                <li>Can you identify branches of Biology?</li>
+                <li>Can you explain MRS GREN?</li>
+                <li>Can you describe the five kingdoms?</li>
+                <li>Can you arrange taxonomic categories?</li>
+                <li>Can you write scientific names correctly?</li>
+            </ul>
+
+            <div class="example">
+                <h3>What's Next?</h3>
+                <p>
+                    Continue to Module 2, where you will explore
+                    cell structure, organelles and movement
+                    of substances across cell membranes.
+                </p>
+
+                <a href="biology-year1-module2.html"
+                   class="video-btn">
+                    Continue to Module 2 →
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+
+    <h3>HolidayHub</h3>
+
+    <p>Biology • Year 1 • Module 1</p>
+
+    <p>Learn Today. Discover Tomorrow.</p>
+
+</footer>
+
+</body>
+</html>
